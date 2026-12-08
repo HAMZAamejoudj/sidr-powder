@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "defaultTitle": "Sidr Powder — Polvo de hoja de sidr de Marruecos, al por mayor y marca blanca",
+    "defaultDescription": "Proveedor especializado en polvo de hoja de sidr elaborado con hojas marroquíes de Ziziphus lotus, para marcas cosméticas, distribuidores y proyectos de marca blanca."
+  },
+  "common": {
+    "availableOnRequest": "Disponible bajo pedido"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "privateLabel": "Marca blanca",
+    "benefits": "Beneficios",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "quote": "Solicitar presupuesto",
+    "menu": "Abrir menú",
+    "close": "Cerrar menú",
+    "main": "Navegación principal",
+    "language": "Idioma",
+    "homeAria": "Sidr Powder — inicio",
+    "skip": "Ir al contenido",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "footer": {
+    "about": "Proveedor especializado en polvo de hoja de sidr de Ziziphus lotus marroquí, suministrado a granel, en envases listos para la venta y en marca blanca a marcas y distribuidores.",
+    "partOf": "Sitio web hermano:",
+    "navTitle": "Explorar",
+    "contactTitle": "Contacto",
+    "address": "Marruecos",
+    "paymentTitle": "Formas de pago",
+    "shippingTitle": "Empresas de transporte",
+    "payment": {
+      "Bank transfer": "Transferencia bancaria",
+      "Western Union": "Western Union",
+      "MoneyGram": "MoneyGram",
+      "Wise": "Wise",
+      "Credit card": "Tarjeta de crédito"
+    },
+    "rights": "Todos los derechos reservados.",
+    "languages": "Idiomas",
+    "privacy": "Política de privacidad",
+    "terms": "Términos y condiciones"
+  },
+  "cta": {
+    "title": "Obtenga **polvo de sidr auténtico** para su empresa.",
+    "text": "Indíquenos el formato, la cantidad y el destino. Le responderemos con especificaciones, opciones de envase y un presupuesto.",
+    "quote": "Solicitar presupuesto",
+    "email": "Escríbanos",
+    "waText": "Hola, me gustaría recibir un presupuesto de polvo de hoja de sidr."
+  },
+  "notFound": {
+    "title": "No se ha encontrado esta página.",
+    "text": "Es posible que el enlace esté desactualizado o que la página se haya trasladado durante la actualización de nuestro sitio web.",
+    "home": "Ir a la página de inicio",
+    "products": "Ver el producto",
+    "blog": "Leer el blog"
+  },
+  "images": {
+    "hero1": "Polvo de hoja de sidr junto a hojas secas de Ziziphus lotus",
+    "hero2": "Polvo de hoja de sidr a granel preparado para el suministro al por mayor",
+    "hero3": "Tarros de marca blanca para una línea de cuidado capilar a base de sidr",
+    "product": "Polvo de hoja de sidr elaborado con hojas de Ziziphus lotus",
+    "productTexture": "Primer plano de la textura fina del polvo de hoja de sidr",
+    "leaves": "Hojas secas del arbusto Ziziphus lotus (sidr)",
+    "bulk": "Polvo de sidr a granel en sacos listos para la exportación",
+    "privateLabel": "Envases de marca blanca personalizados para polvo de sidr",
+    "blog1": "Hojas de Ziziphus lotus",
+    "blog2": "Polvo de sidr utilizado en una rutina de cuidado capilar",
+    "blog3": "Polvo botánico a granel para abastecimiento",
+    "blog4": "Envases para formulación cosmética"
+  },
+  "slider": {
+    "label": "Destacados",
+    "choose": "Elegir diapositiva",
+    "goTo": "Mostrar diapositiva {n}",
+    "prev": "Diapositiva anterior",
+    "next": "Diapositiva siguiente",
+    "pause": "Pausar el pase automático",
+    "play": "Reanudar el pase automático",
+    "status": "Diapositiva {n} de {total}",
+    "slides": [
+      {
+        "eyebrow": "Ziziphus lotus · Marruecos",
+        "title": "Polvo de sidr auténtico. **Con raíces en la naturaleza.**",
+        "text": "Polvo de hoja de sidr de Ziziphus lotus marroquí, para el cuidado natural del cabello, aplicaciones cosméticas profesionales y compradores mayoristas internacionales.",
+        "primary": "Descubra nuestros productos",
+        "secondary": "Solicitar presupuesto",
+        "alt": "Polvo de hoja de sidr junto a hojas secas de Ziziphus lotus"
+      },
+      {
+        "eyebrow": "Suministro al por mayor y a granel",
+        "title": "Suministro botánico fiable **para su empresa.**",
+        "text": "Conozca los formatos de suministro de polvo de sidr, las opciones de envase y las soluciones de abastecimiento para marcas cosméticas, distribuidores y profesionales de la belleza.",
+        "primary": "Ver opciones de suministro",
+        "secondary": "Solicitar especificaciones",
+        "alt": "Polvo de hoja de sidr a granel preparado para el suministro al por mayor"
+      },
+      {
+        "eyebrow": "Marca blanca desde 50 unidades",
+        "title": "Cuidado capilar natural. **Con su propia marca.**",
+        "text": "Cree su propia línea de belleza a base de sidr con envases personalizados y soluciones de marca blanca.",
+        "primary": "Descubrir la marca blanca",
+        "secondary": "Iniciar su proyecto",
+        "alt": "Tarros de marca blanca para una línea de cuidado capilar a base de sidr"
+      }
+    ]
+  },
+  "forms": {
+    "required": "Los campos marcados con * son obligatorios.",
+    "optional": "opcional",
+    "fields": {
+      "name": "Nombre y apellidos",
+      "company": "Nombre de la empresa",
+      "email": "Correo electrónico profesional",
+      "country": "País",
+      "phone": "Teléfono",
+      "supply": "Tipo de suministro",
+      "quantity": "Cantidad estimada",
+      "packaging": "Preferencias de envase",
+      "privateLabel": "Requisitos de marca blanca",
+      "message": "Mensaje"
+    },
+    "supply": {
+      "bulk": "Suministro a granel (kg)",
+      "retail": "Envases listos para la venta (unidades)",
+      "privateLabel": "Marca blanca (unidades)",
+      "notSure": "Aún no lo sé"
+    },
+    "errors": {
+      "name": "Introduzca su nombre y apellidos.",
+      "company": "Introduzca el nombre de su empresa.",
+      "email": "Introduzca una dirección de correo electrónico válida.",
+      "country": "Introduzca su país.",
+      "phone": "Utilice solo cifras, espacios y + ( ) -.",
+      "supply": "Elija un tipo de suministro.",
+      "message": "Añada un mensaje breve (al menos 10 caracteres).",
+      "consent": "Confirme que acepta ser contactado.",
+      "tooLong": "Este texto es demasiado largo."
+    },
+    "consent": "Acepto que Sidr Powder utilice estos datos para responder a mi solicitud, tal como se describe en la <link>Política de privacidad</link>.",
+    "submit": "Enviar solicitud de presupuesto",
+    "submitPl": "Enviar solicitud de marca blanca",
+    "sending": "Enviando…",
+    "response": "Respondemos por correo electrónico.",
+    "successTitle": "Gracias: su solicitud se ha enviado.",
+    "successText": "Nuestro equipo ha recibido su mensaje y le responderá por correo electrónico. Si su solicitud es urgente, también puede contactarnos por WhatsApp.",
+    "another": "Enviar otra solicitud",
+    "errorText": "No se ha podido enviar su solicitud. Inténtelo de nuevo o escriba directamente a orders@moroccanorganica.com.",
+    "unconfigured": "El envío del formulario en línea aún no está configurado. Escriba a orders@moroccanorganica.com o utilice WhatsApp: su solicitud nos llegará por esa vía."
+  },
+  "blogList": {
+    "meta": {
+      "title": "Blog del polvo de sidr — Guías de calidad, uso y compra",
+      "description": "Guías rigurosas sobre el polvo de sidr: identidad botánica, uso en el cuidado capilar, control de calidad, compra a granel, marca blanca y formulación cosmética."
+    },
+    "title": "El blog **del sidr**",
+    "intro": "Guías prácticas y documentadas para quienes utilizan, formulan, compran y venden polvo de sidr.",
+    "featured": "Destacado",
+    "read": "Leer el artículo",
+    "all": "Todos los temas",
+    "filterLabel": "Filtrar artículos por tema",
+    "search": "Buscar artículos",
+    "count": "{n, plural, one {# artículo mostrado} other {# artículos mostrados}}",
+    "empty": "Ningún artículo coincide con su búsqueda.",
+    "readingTime": "{m} min de lectura",
+    "categories": {
+      "botany": "Botánica",
+      "usage": "Cuidado capilar",
+      "sourcing": "Abastecimiento",
+      "formulation": "Formulación"
+    }
+  },
+  "article": {
+    "by": "Por",
+    "author": "Equipo editorial de Sidr Powder",
+    "updated": "actualizado",
+    "toc": "En este artículo",
+    "coverAlt": "Ilustración del artículo: {title}",
+    "related": "Artículos relacionados",
+    "productBox": "De nuestra gama",
+    "productTitle": "Polvo de hoja de sidr — Ziziphus lotus",
+    "productText": "Polvo de hoja de sidr marroquí de origen único, disponible a granel, en envases listos para la venta y en marca blanca.",
+    "productCta": "Ver especificaciones",
+    "quoteCta": "Solicitar presupuesto",
+    "disclaimer": "Este artículo ofrece información general sobre un ingrediente cosmético. No constituye consejo médico. Las personas con una afección del cuero cabelludo o de la piel deben consultar a un profesional sanitario cualificado."
+  },
+  "home": {
+    "meta": {
+      "title": "Proveedor de polvo de sidr marroquí — Al por mayor y marca blanca",
+      "description": "Polvo de hoja de sidr de Ziziphus lotus marroquí. Suministro a granel, en envases listos para la venta y en marca blanca (desde 50 unidades) para marcas y distribuidores."
+    },
+    "trust": {
+      "label": "Por qué trabajar con nosotros",
+      "items": [
+        {
+          "title": "Ziziphus lotus",
+          "text": "Origen botánico confirmado"
+        },
+        {
+          "title": "Origen marroquí",
+          "text": "Hojas de Marruecos"
+        },
+        {
+          "title": "Suministro a granel",
+          "text": "Cantidades en kilogramos"
+        },
+        {
+          "title": "Marca blanca",
+          "text": "Desde 50 unidades"
+        },
+        {
+          "title": "Envíos a todo el mundo",
+          "text": "DHL, FedEx, Aramex y otros"
+        },
+        {
+          "title": "Documentación",
+          "text": "Especificaciones bajo pedido"
+        }
+      ]
+    },
+    "products": {
+      "eyebrow": "Nuestro producto",
+      "title": "Un solo ingrediente, **bien hecho.**",
+      "text": "Nos especializamos en un único producto: el polvo de hoja de sidr de Ziziphus lotus marroquí. En lugar de un catálogo extenso, lo ofrecemos en los formatos de suministro que los compradores profesionales necesitan realmente.",
+      "formats": {
+        "bulk": {
+          "name": "Suministro a granel",
+          "moq": "Pedido mínimo bajo pedido"
+        },
+        "retail": {
+          "name": "Envases listos para la venta",
+          "moq": "Pedido mínimo bajo pedido"
+        },
+        "privateLabel": {
+          "name": "Marca blanca",
+          "moq": "Desde 50 unidades"
+        }
+      },
+      "cta": "Ver detalles del producto",
+      "all": "Comparar formatos de suministro"
+    },
+    "what": {
+      "eyebrow": "¿Qué es el polvo de sidr?",
+      "title": "Un polvo de hoja con una **larga tradición de lavado.**",
+      "paragraphs": [
+        "El polvo de sidr se obtiene secando y moliendo finamente las hojas de arbustos y árboles del género Ziziphus. El nuestro procede de Ziziphus lotus, el azufaifo silvestre del norte de África, conocido en Marruecos como sedra.",
+        "Las hojas contienen de forma natural saponinas, compuestos vegetales que forman una espuma ligera en el agua. En ello se basa el uso tradicional del sidr para lavar el cabello y el cuerpo en el norte de África y Oriente Medio.",
+        "Varias especies de Ziziphus se venden como «sidr» y no son intercambiables. Conocer la especie exacta es importante para el etiquetado, la documentación y la formulación."
+      ],
+      "tableCaption": "Identidad botánica de nuestro polvo de sidr",
+      "facts": [
+        {
+          "k": "Nombre botánico",
+          "v": "Ziziphus lotus (L.) Lam."
+        },
+        {
+          "k": "Familia",
+          "v": "Rhamnaceae"
+        },
+        {
+          "k": "Parte de la planta",
+          "v": "Hojas"
+        },
+        {
+          "k": "Origen",
+          "v": "Marruecos"
+        },
+        {
+          "k": "Forma",
+          "v": "Hojas secas y molidas en polvo"
+        }
+      ],
+      "cta": "Leer la guía completa de beneficios"
+    },
+    "applications": {
+      "eyebrow": "Cuidado del cabello y del cuero cabelludo",
+      "title": "El lugar del sidr en el **cuidado capilar natural.**",
+      "text": "El polvo de sidr se utiliza como ingrediente cosmético, no como tratamiento. Estas son las aplicaciones en las que se emplea con más frecuencia.",
+      "note": "El uso tradicional no equivale a evidencia clínica. Describimos cómo se utiliza el sidr en el cuidado cosmético; no afirmamos que trate la caída del cabello, la caspa ni ninguna afección del cuero cabelludo.",
+      "items": [
+        {
+          "title": "Limpieza botánica",
+          "text": "Mezclado con agua hasta formar una pasta, el sidr proporciona un lavado suave y con poca espuma. Su acción limpiadora procede de las saponinas presentes de forma natural."
+        },
+        {
+          "title": "Mascarillas capilares en polvo",
+          "text": "Se utiliza solo o mezclado con otros polvos botánicos y aceites como mascarilla previa al lavado o con aclarado."
+        },
+        {
+          "title": "Rutinas de lavado tradicionales",
+          "text": "Un lavado arraigado en el cuidado del cabello y del cuerpo del norte de África y Oriente Medio, que a menudo se prepara al momento en casa o en el hammam."
+        },
+        {
+          "title": "Formulaciones capilares",
+          "text": "Lo utilizan las marcas en champús en polvo, mezclas de arcillas y hierbas y productos con aclarado, donde su textura y su identidad forman parte de la historia del producto."
+        },
+        {
+          "title": "Abastecimiento profesional de ingredientes",
+          "text": "Lo compran laboratorios y marcas que necesitan un polvo de sidr trazable y de una sola especie para sus propios desarrollos."
+        }
+      ]
+    },
+    "sourcing": {
+      "eyebrow": "Abastecimiento y calidad",
+      "title": "De la hoja marroquí al **polvo fino.**",
+      "text": "El polvo de hoja de sidr es un producto sencillo, por lo que la calidad depende de una manipulación cuidadosa en cada etapa.",
+      "steps": [
+        {
+          "title": "Selección de las hojas",
+          "text": "Las hojas de Ziziphus lotus se recolectan y se separan de ramitas, espinas y materias extrañas."
+        },
+        {
+          "title": "Secado",
+          "text": "Las hojas se secan antes de la molienda para que el polvo se mantenga estable durante el almacenamiento."
+        },
+        {
+          "title": "Molienda y tamizado",
+          "text": "Las hojas secas se muelen y se tamizan hasta obtener un polvo fino y homogéneo que se mezcla fácilmente con agua."
+        },
+        {
+          "title": "Envasado e identificación del lote",
+          "text": "El polvo se envasa en el formato que usted pida, y los datos del lote se facilitan con la documentación bajo pedido."
+        }
+      ],
+      "disclaimer": "Los datos específicos de cada lote, como el tamaño de partícula, la humedad y la microbiología, se facilitan bajo pedido con cada presupuesto. Solo publicamos lo que podemos documentar."
+    },
+    "commercial": {
+      "label": "Al por mayor y marca blanca",
+      "wholesale": {
+        "eyebrow": "Al por mayor",
+        "title": "Polvo de sidr a granel para **marcas y distribuidores.**",
+        "text": "Para fabricantes, importadores y mayoristas que reenvasan o formulan. Las cantidades se presupuestan en kilogramos.",
+        "points": [
+          "Cantidades a granel en kilogramos",
+          "Envase y pedido mínimo presupuestados para cada pedido",
+          "Exportación mediante mensajería urgente o transporte de carga"
+        ],
+        "cta": "Ver opciones de suministro"
+      },
+      "privateLabel": {
+        "eyebrow": "Marca blanca",
+        "title": "Su marca en un **sidr auténtico.**",
+        "text": "Lance un polvo de sidr con su propia marca sin tener que crear una cadena de suministro. Los pedidos empiezan en 50 unidades.",
+        "points": [
+          "Marca blanca desde 50 unidades",
+          "Selección de envases y etiquetas personalizadas",
+          "Muestras antes de la producción"
+        ],
+        "cta": "Descubrir la marca blanca"
+      }
+    },
+    "industries": {
+      "eyebrow": "A quién suministramos",
+      "title": "Pensado para **compradores profesionales.**",
+      "items": [
+        "Marcas de cuidado capilar",
+        "Laboratorios cosméticos",
+        "Tiendas de belleza natural",
+        "Importadores",
+        "Distribuidores",
+        "Mayoristas",
+        "Spas y hammams",
+        "Empresas de marca blanca"
+      ]
+    },
+    "blog": {
+      "eyebrow": "Del blog",
+      "title": "Guías para **compradores y formuladores.**",
+      "cta": "Todos los artículos"
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Lo que nos **preguntan los compradores.**",
+      "items": [
+        {
+          "q": "¿De qué planta se obtiene su polvo de sidr?",
+          "a": "Nuestro polvo de sidr se elabora con las hojas de Ziziphus lotus (L.) Lam., el azufaifo silvestre autóctono de Marruecos. No se elabora con Ziziphus spina-christi, que es la especie que más se vende como sidr en Oriente Medio y Asia."
+        },
+        {
+          "q": "¿Suministran polvo de sidr al por mayor?",
+          "a": "Sí. Suministramos polvo de hoja de sidr a granel, en kilogramos, a marcas, laboratorios, importadores y distribuidores. Los mínimos a granel y el envase dependen del pedido y se confirman en su presupuesto."
+        },
+        {
+          "q": "¿De dónde procede el polvo de sidr?",
+          "a": "Las hojas proceden de Marruecos, donde Ziziphus lotus crece de forma silvestre en regiones áridas y semiáridas."
+        },
+        {
+          "q": "¿Qué envases están disponibles?",
+          "a": "Ofrecemos envases a granel para pedidos al por mayor y envases listos para la venta o de marca blanca para marcas. Los tamaños y materiales exactos se confirman en cada presupuesto."
+        },
+        {
+          "q": "¿Cuál es la cantidad mínima de pedido?",
+          "a": "Los pedidos de marca blanca empiezan en 50 unidades. Los mínimos para pedidos a granel y para envases listos para la venta se presupuestan bajo pedido, porque dependen del envase que elija."
+        },
+        {
+          "q": "¿Qué documentos pueden facilitar?",
+          "a": "Al solicitar un presupuesto, indíquenos qué documentos exige su mercado, por ejemplo una ficha de especificaciones, un certificado de análisis o un certificado de origen. Le confirmamos qué está disponible para su lote antes de que haga el pedido."
+        },
+        {
+          "q": "¿Puedo vender polvo de sidr con mi propia marca?",
+          "a": "Sí. Nuestro servicio de marca blanca incluye el polvo, la selección del envase y su etiqueta, a partir de 50 unidades."
+        },
+        {
+          "q": "¿Cómo debe conservarse el polvo de sidr?",
+          "a": "Guárdelo en un recipiente cerrado, en un lugar fresco y seco, protegido de la luz solar directa y de la humedad. Cierre el envase después de cada uso."
+        },
+        {
+          "q": "¿Realizan envíos internacionales?",
+          "a": "Sí. Enviamos a todo el mundo con empresas de transporte como DHL, FedEx, Aramex, TNT, EMS y Chronopost. La mejor opción depende del volumen del pedido y del destino."
+        }
+      ]
+    },
+    "finalCta": "Obtenga **polvo de sidr auténtico** para su empresa."
+  },
+  "product": {
+    "meta": {
+      "title": "Polvo de hoja de sidr (Ziziphus lotus) — Granel y marca blanca",
+      "description": "Polvo de hoja de sidr de Ziziphus lotus marroquí: especificaciones, usos, precauciones, almacenamiento, envases y marca blanca desde 50 unidades. Pida presupuesto."
+    },
+    "eyebrow": "Polvo de sidr · Ziziphus lotus",
+    "name": "Polvo de hoja de sidr",
+    "short": "Hojas finamente molidas de Ziziphus lotus marroquí, el azufaifo silvestre conocido localmente como sedra. Un único ingrediente botánico para el cuidado capilar natural y la formulación cosmética.",
+    "lead": "Hojas finamente molidas de Ziziphus lotus marroquí. Un único ingrediente botánico utilizado en el lavado tradicional del cabello, en mascarillas en polvo y en formulaciones cosméticas naturales. Se suministra a granel, en envases listos para la venta y en marca blanca.",
+    "galleryLabel": "Imágenes del producto",
+    "specs": [
+      {
+        "k": "Nombre botánico",
+        "v": "Ziziphus lotus (L.) Lam."
+      },
+      {
+        "k": "Familia",
+        "v": "Rhamnaceae"
+      },
+      {
+        "k": "Nombres comunes",
+        "v": "Sidr, sedra, azufaifo silvestre, azufaifo loto"
+      },
+      {
+        "k": "Parte de la planta",
+        "v": "Hojas"
+      },
+      {
+        "k": "Origen",
+        "v": "Marruecos"
+      },
+      {
+        "k": "Forma",
+        "v": "Polvo seco finamente molido"
+      },
+      {
+        "k": "Nombre INCI",
+        "v": "Pendiente de confirmar — disponible bajo pedido"
+      },
+      {
+        "k": "Tamaño de partícula",
+        "v": "Disponible bajo pedido"
+      },
+      {
+        "k": "Vida útil",
+        "v": "Disponible bajo pedido"
+      },
+      {
+        "k": "Pedido mínimo en marca blanca",
+        "v": "50 unidades"
+      }
+    ],
+    "formatsTitle": "Formatos de suministro",
+    "formats": {
+      "bulk": {
+        "name": "A granel",
+        "moq": "Pedido mínimo bajo pedido"
+      },
+      "retail": {
+        "name": "Listo para la venta",
+        "moq": "Pedido mínimo bajo pedido"
+      },
+      "privateLabel": {
+        "name": "Marca blanca",
+        "moq": "Desde 50 unidades"
+      }
+    },
+    "quoteCta": "Solicitar presupuesto",
+    "waText": "Hola, me gustaría recibir las especificaciones y un presupuesto del polvo de hoja de sidr (Ziziphus lotus).",
+    "docsNote": "Ficha de especificaciones y documentos del lote: indíquenos qué exige su mercado y le confirmaremos la disponibilidad antes de que haga el pedido.",
+    "detailsLabel": "Detalles del producto",
+    "onThisPage": "En esta página",
+    "schemaCategory": "Ingrediente botánico cosmético",
+    "sections": [
+      {
+        "id": "description",
+        "title": "Descripción del producto",
+        "paragraphs": [
+          "Nuestro polvo de hoja de sidr se elabora con las hojas de Ziziphus lotus, un arbusto espinoso de la familia de las ramnáceas que crece de forma silvestre en las regiones áridas y semiáridas de Marruecos. Las hojas se secan y después se muelen y tamizan hasta obtener un polvo fino.",
+          "Es un polvo botánico de un solo ingrediente. Los clientes lo utilizan tal cual, mezclado con agua, o como materia prima en sus propios productos de cuidado del cabello y del cuerpo."
+        ]
+      },
+      {
+        "id": "botanical-identity",
+        "title": "Identidad botánica",
+        "paragraphs": [
+          "«Sidr» es un nombre comercial, no una especie. Los polvos que se venden como sidr pueden proceder de Ziziphus lotus, Ziziphus spina-christi, Ziziphus jujuba u otras especies de Ziziphus. Están emparentadas, pero no son la misma planta.",
+          "Nuestro polvo se elabora exclusivamente con Ziziphus lotus (L.) Lam. Si su etiqueta o su expediente reglamentario requiere un nombre INCI, consúltenos: confirmamos la denominación correcta para esta especie en lugar de tomar prestado el nombre INCI de otro Ziziphus."
+        ]
+      },
+      {
+        "id": "characteristics",
+        "title": "Características físicas",
+        "paragraphs": [
+          "Polvo de hoja fino, de color verde a verde oliva, con un suave olor herbáceo. Se dispersa en agua y forma una pasta homogénea. El color puede variar ligeramente de una cosecha a otra, como en cualquier producto natural a base de hojas."
+        ]
+      },
+      {
+        "id": "applications",
+        "title": "Aplicaciones cosméticas",
+        "paragraphs": [
+          "El polvo de hoja de sidr se utiliza como ingrediente cosmético con aclarado en:"
+        ],
+        "list": [
+          "Lavados capilares botánicos y champús en polvo",
+          "Mascarillas capilares previas al lavado y con aclarado",
+          "Mezclas de polvos herbales con arcillas u otros polvos vegetales",
+          "Geles de baño y rituales de tipo hammam"
+        ]
+      },
+      {
+        "id": "traditional-uses",
+        "title": "Usos tradicionales",
+        "paragraphs": [
+          "En el norte de África y Oriente Medio, las hojas de sidr se han triturado y mezclado con agua desde hace mucho tiempo para lavar el cabello y el cuerpo. Son usos tradicionales. Muestran cómo se ha valorado la planta, pero no constituyen una prueba clínica de ningún efecto."
+        ]
+      },
+      {
+        "id": "usage",
+        "title": "Indicaciones de uso",
+        "paragraphs": [
+          "No existe una única proporción correcta. La mayoría de los usuarios mezclan el polvo con agua tibia hasta obtener una pasta homogénea, la aplican sobre el cabello húmedo y el cuero cabelludo, la dejan actuar unos minutos y aclaran a fondo. El polvo no hace espuma como un champú sintético.",
+          "Las marcas deben establecer sus propias instrucciones, dosis de uso y alegaciones para los productos terminados, a partir de sus propios ensayos y de la normativa de su mercado."
+        ]
+      },
+      {
+        "id": "precautions",
+        "title": "Precauciones",
+        "paragraphs": [
+          "Solo para uso externo. Evite el contacto con los ojos; en caso de contacto, aclare con abundante agua. Interrumpa el uso si se produce irritación. Manténgase fuera del alcance de los niños. Como cualquier material vegetal, el sidr puede causar sensibilidad en algunas personas."
+        ]
+      },
+      {
+        "id": "storage",
+        "title": "Almacenamiento",
+        "paragraphs": [
+          "Consérvese en un recipiente bien cerrado, en un lugar fresco y seco, protegido de la luz solar directa y de la humedad. La humedad provoca grumos y acorta la vida del polvo. La vida útil de su lote se confirma bajo pedido."
+        ]
+      },
+      {
+        "id": "packaging",
+        "title": "Envasado, venta al por mayor y marca blanca",
+        "paragraphs": [
+          "Los pedidos a granel se suministran en kilogramos. Los pedidos listos para la venta y de marca blanca se suministran en unidades. Los pedidos de marca blanca empiezan en 50 unidades. Los mínimos a granel y para envases listos para la venta, así como los tamaños y materiales de envase disponibles, se presupuestan para cada pedido."
+        ]
+      },
+      {
+        "id": "documentation",
+        "title": "Documentación técnica",
+        "paragraphs": [
+          "Indíquenos qué documentos exige su mercado, por ejemplo una ficha de especificaciones, un certificado de análisis, una ficha de datos de seguridad o un certificado de origen. Le confirmamos qué podemos facilitar para su lote antes de que realice el pedido."
+        ]
+      }
+    ],
+    "patchTest": "Antes del primer uso, pruebe una pequeña cantidad en la cara interna del brazo y espere 24 horas. No lo utilice sobre piel dañada o irritada.",
+    "faqTitle": "Preguntas sobre el producto",
+    "faq": [
+      {
+        "q": "¿Es lo mismo que el polvo de sidr de Ziziphus spina-christi?",
+        "a": "No. Nuestro polvo se elabora con Ziziphus lotus. Ziziphus spina-christi es una especie emparentada que suele venderse como sidr en Oriente Medio y Asia. No deben etiquetarse como el mismo ingrediente."
+      },
+      {
+        "q": "¿Contiene aditivos?",
+        "a": "El producto se suministra únicamente como hojas de sidr molidas. Solicite la ficha de especificaciones de su lote para confirmar su composición."
+      },
+      {
+        "q": "¿Tiene certificación ecológica?",
+        "a": "Actualmente no declaramos ninguna certificación ecológica para este producto."
+      },
+      {
+        "q": "¿Puedo obtener una muestra?",
+        "a": "Sí. Podemos preparar muestras para compradores profesionales antes de un pedido. Pídalas en su solicitud de presupuesto."
+      },
+      {
+        "q": "¿Cuál es el pedido mínimo?",
+        "a": "Los pedidos de marca blanca empiezan en 50 unidades. Los mínimos a granel y para envases listos para la venta se presupuestan para cada pedido."
+      }
+    ],
+    "relatedTitle": "Más información sobre el sidr"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Polvo de sidr: a granel, listo para la venta y marca blanca",
+      "description": "Polvo de hoja de sidr de Ziziphus lotus marroquí en tres formatos: a granel (kg), envases listos para la venta y marca blanca desde 50 unidades. Compare y pida presupuesto."
+    },
+    "title": "Polvo de sidr, en el formato **que su empresa necesita.**",
+    "intro": "Suministramos un único producto, el polvo de hoja de sidr de Ziziphus lotus marroquí, en tres formatos para marcas, distribuidores y empresas de marca blanca.",
+    "highlights": [
+      "Una sola especie: Ziziphus lotus (L.) Lam.",
+      "Hojas de Marruecos, secadas y finamente molidas",
+      "Suministro a granel, listo para la venta y en marca blanca",
+      "Marca blanca desde 50 unidades"
+    ],
+    "viewProduct": "Ver todas las especificaciones",
+    "requestSpecs": "Solicitar especificaciones",
+    "compare": {
+      "eyebrow": "Formatos de suministro",
+      "title": "Compare **granel, venta al público y marca blanca.**",
+      "intro": "El polvo es el mismo en todos los formatos. Lo que cambia es la unidad, el envase y el tipo de cliente al que va dirigido.",
+      "feature": "Característica",
+      "rows": [
+        {
+          "label": "Unidad",
+          "bulk": "Kilogramos",
+          "retail": "Unidades",
+          "privateLabel": "Unidades"
+        },
+        {
+          "label": "Pedido mínimo",
+          "bulk": "Bajo pedido",
+          "retail": "Bajo pedido",
+          "privateLabel": "Desde 50 unidades"
+        },
+        {
+          "label": "Envase",
+          "bulk": "Envase a granel, confirmado para cada pedido",
+          "retail": "Envases para el consumidor, tamaños bajo pedido",
+          "privateLabel": "Selección de envase con su etiqueta"
+        },
+        {
+          "label": "Marca",
+          "bulk": "Sin marca",
+          "retail": "Listo para vender",
+          "privateLabel": "Su marca"
+        },
+        {
+          "label": "Ideal para",
+          "bulk": "Fabricantes, laboratorios, reenvasadores, distribuidores",
+          "retail": "Tiendas, spas, hammams",
+          "privateLabel": "Marcas de cuidado capilar nuevas y en crecimiento"
+        }
+      ],
+      "note": "Los precios dependen del formato, la cantidad, el envase y el destino, y se presupuestan de forma individual."
+    },
+    "faqTitle": "Preguntas sobre **pedidos**",
+    "faq": [
+      {
+        "q": "¿Por qué solo hay un producto?",
+        "a": "Estamos especializados en el sidr. En lugar de presentar el mismo polvo varias veces, ofrecemos un único producto bien documentado en los formatos que necesitan los compradores."
+      },
+      {
+        "q": "¿Cómo obtengo un precio?",
+        "a": "Envíe una solicitud de presupuesto indicando el formato, la cantidad, sus preferencias de envase y el país de destino. Los precios se presupuestan para cada pedido."
+      },
+      {
+        "q": "¿Pueden suministrar hojas secas enteras?",
+        "a": "Consúltenos. Solo ofrecemos los formatos que podemos suministrar de forma constante, y le confirmaremos la disponibilidad con su presupuesto."
+      }
+    ]
+  },
+  "privateLabel": {
+    "meta": {
+      "title": "Polvo de sidr de marca blanca — Cree su marca de cuidado capilar",
+      "description": "Lance su propia marca de polvo de sidr. Marca blanca desde 50 unidades: polvo de Ziziphus lotus marroquí, selección de envases, etiquetas personalizadas y muestras."
+    },
+    "eyebrow": "Marca blanca",
+    "title": "Polvo de sidr de marca blanca: **cree su propia marca de cuidado capilar natural.**",
+    "intro": "Ponga su nombre en un polvo de hoja de sidr de Ziziphus lotus marroquí. Nosotros suministramos el polvo, le ayudamos a elegir el envase y aplicamos su etiqueta, para que pueda lanzar su producto sin crear su propia cadena de suministro.",
+    "ctaStart": "Iniciar su proyecto",
+    "ctaProcess": "Ver cómo funciona",
+    "moqBadge": {
+      "label": "Mínimo en marca blanca",
+      "value": "50 uds.",
+      "text": "Una cantidad inicial reducida para probar un nuevo producto o mercado."
+    },
+    "services": {
+      "eyebrow": "Lo que ofrecemos",
+      "title": "Del polvo al **producto con su marca.**",
+      "text": "El alcance de cada proyecto se confirma en su presupuesto.",
+      "items": [
+        {
+          "title": "Abastecimiento de polvo de sidr",
+          "text": "Polvo de hoja de Ziziphus lotus de Marruecos, de una única especie identificada."
+        },
+        {
+          "title": "Formatos listos para personalizar",
+          "text": "El polvo envasado en formatos de consumo adecuados para su etiqueta."
+        },
+        {
+          "title": "Selección de envases",
+          "text": "Elija entre las opciones de envase disponibles para la cantidad de su pedido."
+        },
+        {
+          "title": "Etiquetado personalizado",
+          "text": "Su etiqueta y su marca aplicadas al envase que elija."
+        },
+        {
+          "title": "Muestras",
+          "text": "Muestras antes de la producción, para que pueda comprobar el polvo y el envase."
+        },
+        {
+          "title": "Documentos de calidad",
+          "text": "Documentos para su mercado, confirmados antes de que haga el pedido."
+        },
+        {
+          "title": "Preparación del pedido",
+          "text": "Embalaje y preparación de sus unidades con marca para el envío."
+        },
+        {
+          "title": "Envío internacional",
+          "text": "Entrega en todo el mundo con empresas de mensajería urgente y de transporte de carga."
+        }
+      ]
+    },
+    "moq": {
+      "eyebrow": "Cantidades mínimas de pedido",
+      "title": "Mínimos claros, **por formato.**",
+      "text": "Cada formato tiene su propio mínimo. No aplicamos una misma cifra a todo.",
+      "cols": {
+        "format": "Formato",
+        "unit": "Se mide en",
+        "moq": "Mínimo"
+      },
+      "rows": [
+        {
+          "format": "Marca blanca",
+          "unit": "Unidades",
+          "moq": "50 unidades"
+        },
+        {
+          "format": "Listo para la venta",
+          "unit": "Unidades",
+          "moq": "Bajo pedido"
+        },
+        {
+          "format": "A granel",
+          "unit": "Kilogramos",
+          "moq": "Bajo pedido"
+        }
+      ],
+      "note": "Algunos tipos de envase tienen sus propios mínimos. Los confirmamos en su presupuesto."
+    },
+    "process": {
+      "eyebrow": "Cómo funciona",
+      "title": "Siete pasos hacia **su propio producto de sidr.**",
+      "text": "Cada proyecto sigue la misma secuencia clara, adaptada a sus necesidades.",
+      "step": "Paso {n}",
+      "steps": [
+        {
+          "title": "Comparta sus requisitos",
+          "text": "Indíquenos su mercado, la cantidad prevista, su rango de presupuesto y sus plazos."
+        },
+        {
+          "title": "Seleccione el formato",
+          "text": "Acordamos el formato del polvo y la cantidad de llenado de su producto."
+        },
+        {
+          "title": "Elija el envase",
+          "text": "Seleccione el envase entre las opciones disponibles para su cantidad."
+        },
+        {
+          "title": "Revise el etiquetado",
+          "text": "Envíenos su diseño. Revisamos con usted la colocación y los requisitos de impresión."
+        },
+        {
+          "title": "Confirme especificaciones y presupuesto",
+          "text": "Recibirá las especificaciones, la lista de documentos y el presupuesto definitivo."
+        },
+        {
+          "title": "Apruebe el pedido",
+          "text": "Tras la aprobación y el acuerdo sobre las condiciones de pago, se preparan sus unidades."
+        },
+        {
+          "title": "Organice el envío",
+          "text": "Enviamos con la empresa de transporte que mejor se adapte a su volumen y destino."
+        }
+      ]
+    },
+    "form": {
+      "title": "Inicie su **proyecto de marca blanca.**",
+      "text": "Cuantos más detalles nos dé, más precisa será nuestra primera respuesta.",
+      "checklist": [
+        "Su mercado objetivo y su país",
+        "Número aproximado de unidades",
+        "Tipo y tamaño de envase preferidos",
+        "Si el diseño de su etiqueta ya está listo"
+      ]
+    },
+    "faqTitle": "Preguntas sobre **marca blanca**",
+    "faq": [
+      {
+        "q": "¿Cuál es el mínimo para marca blanca?",
+        "a": "Los pedidos de marca blanca empiezan en 50 unidades. Algunas opciones de envase pueden requerir una cantidad mayor; se lo confirmamos en su presupuesto."
+      },
+      {
+        "q": "¿Diseñan etiquetas?",
+        "a": "Aplicamos su etiqueta al envase. Si aún no tiene el diseño, indíquelo en su solicitud y le explicaremos las opciones."
+      },
+      {
+        "q": "¿Puedo ver muestras primero?",
+        "a": "Sí. Podemos preparar muestras antes de la producción."
+      },
+      {
+        "q": "¿Quién es responsable de las alegaciones del producto y del cumplimiento normativo?",
+        "a": "Como titular de la marca, usted es responsable de las alegaciones de su etiqueta y del cumplimiento de la normativa cosmética del mercado donde venda. Nosotros le facilitamos la información del producto y los documentos que necesita para ese trabajo."
+      }
+    ]
+  },
+  "benefits": {
+    "meta": {
+      "title": "Beneficios del polvo de sidr para el cabello y la piel: la guía",
+      "description": "Qué es el polvo de sidr, sus usos tradicionales y lo que respalda la evidencia en el cuidado del cabello y la piel. Modo de uso, seguridad, sidr frente a henna y champú."
+    },
+    "eyebrow": "Guía de beneficios",
+    "title": "Beneficios del polvo de sidr para **el cabello, el cuero cabelludo y la cosmética natural.**",
+    "intro": "Una guía clara sobre qué es el polvo de sidr, cómo se utiliza tradicionalmente, qué dice la investigación y dónde termina la evidencia.",
+    "reviewed": "Contenido revisado el {date}",
+    "toc": "En esta página",
+    "asideTitle": "Polvo de hoja de sidr",
+    "asideText": "Polvo de hoja de Ziziphus lotus marroquí, a granel y en marca blanca.",
+    "asideCta": "Ver el producto",
+    "relatedTitle": "Para saber más"
+  },
+  "contact": {
+    "meta": {
+      "title": "Contacto y presupuesto — Polvo de sidr al por mayor y marca blanca",
+      "description": "Solicite un presupuesto de polvo de hoja de sidr a granel, en envases listos para la venta o en marca blanca. Contacto por correo, teléfono y WhatsApp para profesionales."
+    },
+    "title": "Solicite un **presupuesto.**",
+    "intro": "Indíquenos lo que necesita: formato, cantidad, envase y destino. Le responderemos por correo electrónico con especificaciones y precios.",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "whatsappValue": "Escríbanos por WhatsApp",
+    "waText": "Hola, tengo una pregunta sobre el polvo de sidr.",
+    "address": "Ubicación",
+    "addressValue": "Marruecos",
+    "company": "Los pedidos y presupuestos se gestionan a través de orders@moroccanorganica.com.",
+    "formTitle": "Formulario de solicitud de presupuesto"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Cómo recopila y utiliza Sidr Powder los datos personales enviados a través de este sitio web."
+    },
+    "terms": {
+      "title": "Términos y condiciones",
+      "description": "Condiciones de uso del sitio web de Sidr Powder y condiciones generales aplicables a los presupuestos."
+    }
+  }
+}

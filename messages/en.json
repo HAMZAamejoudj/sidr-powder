@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "defaultTitle": "Sidr Powder — Moroccan Ziziphus lotus Leaf Powder, Wholesale & Private Label",
+    "defaultDescription": "Specialist supplier of Sidr leaf powder made from Moroccan Ziziphus lotus leaves, for cosmetic brands, distributors and private-label projects."
+  },
+  "common": {
+    "availableOnRequest": "Available on request"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "privateLabel": "Private Label",
+    "benefits": "Benefits",
+    "blog": "Blog",
+    "contact": "Contact",
+    "quote": "Request a Quote",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "main": "Main navigation",
+    "language": "Language",
+    "homeAria": "Sidr Powder — home",
+    "skip": "Skip to content",
+    "breadcrumb": "Breadcrumb"
+  },
+  "footer": {
+    "about": "A specialist source of Sidr leaf powder from Moroccan Ziziphus lotus, supplied in bulk, retail-ready and private-label formats to brands and distributors.",
+    "partOf": "Sister website:",
+    "navTitle": "Explore",
+    "contactTitle": "Contact",
+    "address": "Morocco",
+    "paymentTitle": "Payment methods",
+    "shippingTitle": "Shipping partners",
+    "payment": {
+      "Bank transfer": "Bank transfer",
+      "Western Union": "Western Union",
+      "MoneyGram": "MoneyGram",
+      "Wise": "Wise",
+      "Credit card": "Credit card"
+    },
+    "rights": "All rights reserved.",
+    "languages": "Languages",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "cta": {
+    "title": "Source **authentic Sidr powder** for your business.",
+    "text": "Tell us your format, quantity and destination. We reply with specifications, packaging options and a quotation.",
+    "quote": "Request a Quote",
+    "email": "Email us",
+    "waText": "Hello, I would like a quotation for Sidr leaf powder."
+  },
+  "notFound": {
+    "title": "This page could not be found.",
+    "text": "The link may be outdated, or the page may have moved during our website update.",
+    "home": "Go to the homepage",
+    "products": "View the product",
+    "blog": "Read the journal"
+  },
+  "images": {
+    "hero1": "Sidr leaf powder beside dried Ziziphus lotus leaves",
+    "hero2": "Bulk Sidr leaf powder prepared for wholesale supply",
+    "hero3": "Private-label jars for a Sidr-based hair care collection",
+    "product": "Sidr leaf powder made from Ziziphus lotus leaves",
+    "productTexture": "Close view of the fine texture of Sidr leaf powder",
+    "leaves": "Dried leaves of the Ziziphus lotus (Sidr) shrub",
+    "bulk": "Bulk Sidr powder in sacks ready for export",
+    "privateLabel": "Branded private-label packaging for Sidr powder",
+    "blog1": "Ziziphus lotus leaves",
+    "blog2": "Sidr powder used in a hair care routine",
+    "blog3": "Bulk botanical powder for sourcing",
+    "blog4": "Cosmetic formulation packaging"
+  },
+  "slider": {
+    "label": "Featured",
+    "choose": "Choose slide",
+    "goTo": "Show slide {n}",
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "pause": "Pause automatic slides",
+    "play": "Play automatic slides",
+    "status": "Slide {n} of {total}",
+    "slides": [
+      {
+        "eyebrow": "Ziziphus lotus · Morocco",
+        "title": "Authentic Sidr Powder. **Rooted in Nature.**",
+        "text": "Sidr leaf powder from Moroccan Ziziphus lotus, for natural hair care, professional cosmetic applications and international wholesale buyers.",
+        "primary": "Explore Our Products",
+        "secondary": "Request a Quote",
+        "alt": "Sidr leaf powder beside dried Ziziphus lotus leaves"
+      },
+      {
+        "eyebrow": "Wholesale & bulk supply",
+        "title": "Reliable Botanical Supply **for Your Business.**",
+        "text": "Explore Sidr powder supply formats, packaging options and sourcing solutions for cosmetic brands, distributors and professional beauty businesses.",
+        "primary": "Explore Supply Options",
+        "secondary": "Request Specifications",
+        "alt": "Bulk Sidr leaf powder prepared for wholesale supply"
+      },
+      {
+        "eyebrow": "Private label from 50 pieces",
+        "title": "Natural Hair Care. **Your Own Brand.**",
+        "text": "Build your own Sidr-based beauty collection with personalised packaging and private-label solutions.",
+        "primary": "Discover Private Label",
+        "secondary": "Start Your Project",
+        "alt": "Private-label jars for a Sidr-based hair care collection"
+      }
+    ]
+  },
+  "forms": {
+    "required": "Fields marked * are required.",
+    "optional": "optional",
+    "fields": {
+      "name": "Full name",
+      "company": "Company name",
+      "email": "Business email",
+      "country": "Country",
+      "phone": "Telephone",
+      "supply": "Supply type",
+      "quantity": "Estimated quantity",
+      "packaging": "Packaging preferences",
+      "privateLabel": "Private-label requirements",
+      "message": "Message"
+    },
+    "supply": {
+      "bulk": "Bulk supply (kg)",
+      "retail": "Retail-ready packs (pieces)",
+      "privateLabel": "Private label (pieces)",
+      "notSure": "Not sure yet"
+    },
+    "errors": {
+      "name": "Please enter your full name.",
+      "company": "Please enter your company name.",
+      "email": "Please enter a valid email address.",
+      "country": "Please enter your country.",
+      "phone": "Please use digits, spaces and + ( ) - only.",
+      "supply": "Please choose a supply type.",
+      "message": "Please add a short message (at least 10 characters).",
+      "consent": "Please confirm you agree to be contacted.",
+      "tooLong": "This entry is too long."
+    },
+    "consent": "I agree that Sidr Powder may use these details to answer my request, as described in the <link>Privacy Policy</link>.",
+    "submit": "Send quote request",
+    "submitPl": "Send private-label request",
+    "sending": "Sending…",
+    "response": "We reply by email.",
+    "successTitle": "Thank you — your request was sent.",
+    "successText": "Our team has received your message and will reply by email. If your request is urgent, you can also contact us on WhatsApp.",
+    "another": "Send another request",
+    "errorText": "Your request could not be sent. Please try again, or email orders@moroccanorganica.com directly.",
+    "unconfigured": "Online form delivery is not configured yet. Please email orders@moroccanorganica.com or use WhatsApp — your request will reach us there."
+  },
+  "blogList": {
+    "meta": {
+      "title": "Sidr Powder Journal — Guides on Quality, Use and Sourcing",
+      "description": "Evidence-aware guides on Sidr powder: botanical identity, hair care use, quality checks, bulk buying, private label and cosmetic formulation."
+    },
+    "title": "The Sidr **Journal**",
+    "intro": "Practical, referenced guides for people who use, formulate, buy and sell Sidr powder.",
+    "featured": "Featured",
+    "read": "Read the article",
+    "all": "All topics",
+    "filterLabel": "Filter articles by topic",
+    "search": "Search articles",
+    "count": "{n, plural, one {# article} other {# articles}} shown",
+    "empty": "No article matches your search.",
+    "readingTime": "{m} min read",
+    "categories": {
+      "botany": "Botany",
+      "usage": "Hair care",
+      "sourcing": "Sourcing",
+      "formulation": "Formulation"
+    }
+  },
+  "article": {
+    "by": "By",
+    "author": "Sidr Powder Editorial Team",
+    "updated": "updated",
+    "toc": "In this article",
+    "coverAlt": "Illustration for the article: {title}",
+    "related": "Related articles",
+    "productBox": "From our range",
+    "productTitle": "Sidr Leaf Powder — Ziziphus lotus",
+    "productText": "Single-origin Moroccan Sidr leaf powder, available in bulk, retail-ready and private-label formats.",
+    "productCta": "View specifications",
+    "quoteCta": "Request a quote",
+    "disclaimer": "This article is for general information about a cosmetic ingredient. It is not medical advice. People with a scalp or skin condition should consult a qualified health professional."
+  },
+  "home": {
+    "meta": {
+      "title": "Sidr Powder Supplier — Moroccan Ziziphus lotus Leaf Powder, Wholesale & Private Label",
+      "description": "Source Sidr leaf powder made from Moroccan Ziziphus lotus leaves. Bulk, retail-ready and private-label supply (from 50 pieces) for cosmetic brands and distributors."
+    },
+    "trust": {
+      "label": "Why work with us",
+      "items": [
+        {
+          "title": "Ziziphus lotus",
+          "text": "Botanical source confirmed"
+        },
+        {
+          "title": "Moroccan origin",
+          "text": "Leaves from Morocco"
+        },
+        {
+          "title": "Bulk supply",
+          "text": "Quantities in kilograms"
+        },
+        {
+          "title": "Private label",
+          "text": "From 50 pieces"
+        },
+        {
+          "title": "Worldwide shipping",
+          "text": "DHL, FedEx, Aramex and more"
+        },
+        {
+          "title": "Documentation",
+          "text": "Specifications on request"
+        }
+      ]
+    },
+    "products": {
+      "eyebrow": "Our product",
+      "title": "One ingredient, **done properly.**",
+      "text": "We specialise in a single product: Sidr leaf powder from Moroccan Ziziphus lotus. Instead of a long catalogue, we offer it in the supply formats professional buyers actually need.",
+      "formats": {
+        "bulk": {
+          "name": "Bulk supply",
+          "moq": "MOQ on request"
+        },
+        "retail": {
+          "name": "Retail-ready packs",
+          "moq": "MOQ on request"
+        },
+        "privateLabel": {
+          "name": "Private label",
+          "moq": "From 50 pieces"
+        }
+      },
+      "cta": "View product details",
+      "all": "Compare supply formats"
+    },
+    "what": {
+      "eyebrow": "What is Sidr powder?",
+      "title": "A leaf powder with a **long washing tradition.**",
+      "paragraphs": [
+        "Sidr powder is made by drying and finely grinding the leaves of shrubs and trees in the genus Ziziphus. Ours comes from Ziziphus lotus, the wild jujube of North Africa, known in Morocco as sedra.",
+        "The leaves naturally contain saponins, plant compounds that form a light foam in water. This is the basis of Sidr’s long use as a traditional wash for hair and body across North Africa and the Middle East.",
+        "Several Ziziphus species are sold as “Sidr”, and they are not interchangeable. Knowing the exact species matters for labelling, documentation and formulation."
+      ],
+      "tableCaption": "Botanical identity of our Sidr powder",
+      "facts": [
+        {
+          "k": "Botanical name",
+          "v": "Ziziphus lotus (L.) Lam."
+        },
+        {
+          "k": "Plant family",
+          "v": "Rhamnaceae"
+        },
+        {
+          "k": "Plant part",
+          "v": "Leaves"
+        },
+        {
+          "k": "Origin",
+          "v": "Morocco"
+        },
+        {
+          "k": "Form",
+          "v": "Dried, ground leaf powder"
+        }
+      ],
+      "cta": "Read the full benefits guide"
+    },
+    "applications": {
+      "eyebrow": "Hair & scalp care",
+      "title": "Where Sidr fits in **natural hair care.**",
+      "text": "Sidr powder is used as a cosmetic ingredient, not a treatment. These are the applications where it is most commonly used.",
+      "note": "Traditional use is not the same as clinical evidence. We describe how Sidr is used in cosmetic care; we do not claim it treats hair loss, dandruff or any scalp condition.",
+      "items": [
+        {
+          "title": "Botanical cleansing",
+          "text": "Mixed with water into a paste, Sidr gives a mild, low-foam wash. Its cleansing action comes from naturally occurring saponins."
+        },
+        {
+          "title": "Powdered hair masks",
+          "text": "Used alone or blended with other botanical powders and oils as a pre-wash or rinse-off mask."
+        },
+        {
+          "title": "Traditional washing routines",
+          "text": "A long-standing wash in North African and Middle Eastern hair and body care, often prepared fresh at home or in the hammam."
+        },
+        {
+          "title": "Hair care formulations",
+          "text": "Used by brands in powder shampoos, clay and herb blends, and rinse-off products, where its texture and identity are part of the product story."
+        },
+        {
+          "title": "Professional ingredient sourcing",
+          "text": "Bought by laboratories and brands that need a traceable, single-species Sidr powder for their own development work."
+        }
+      ]
+    },
+    "sourcing": {
+      "eyebrow": "Sourcing & quality",
+      "title": "From Moroccan leaf to **fine powder.**",
+      "text": "Sidr leaf powder is a simple product, so quality comes down to careful handling at each stage.",
+      "steps": [
+        {
+          "title": "Leaf selection",
+          "text": "Leaves of Ziziphus lotus are collected and separated from twigs, thorns and foreign matter."
+        },
+        {
+          "title": "Drying",
+          "text": "Leaves are dried before milling, so the powder stays stable during storage."
+        },
+        {
+          "title": "Grinding & sieving",
+          "text": "Dried leaves are ground and sieved into a fine, even powder that mixes easily with water."
+        },
+        {
+          "title": "Packing & batch identification",
+          "text": "Powder is packed in the format you order, and batch details are provided with documentation on request."
+        }
+      ],
+      "disclaimer": "Batch-specific details such as particle size, moisture and microbiology are provided on request with each quotation. We publish only what we can document."
+    },
+    "commercial": {
+      "label": "Wholesale and private label",
+      "wholesale": {
+        "eyebrow": "Wholesale",
+        "title": "Bulk Sidr powder for **brands and distributors.**",
+        "text": "For manufacturers, importers and wholesalers who repack or formulate. Quantities are quoted in kilograms.",
+        "points": [
+          "Bulk quantities in kilograms",
+          "Packaging and MOQ quoted per order",
+          "Export by express or freight carriers"
+        ],
+        "cta": "Explore supply options"
+      },
+      "privateLabel": {
+        "eyebrow": "Private label",
+        "title": "Your brand on **authentic Sidr.**",
+        "text": "Launch a Sidr powder under your own label without building a supply chain. Orders start at 50 pieces.",
+        "points": [
+          "Private label from 50 pieces",
+          "Packaging selection and custom labels",
+          "Samples before production"
+        ],
+        "cta": "Discover private label"
+      }
+    },
+    "industries": {
+      "eyebrow": "Who we supply",
+      "title": "Built for **professional buyers.**",
+      "items": [
+        "Hair care brands",
+        "Cosmetic laboratories",
+        "Natural beauty retailers",
+        "Importers",
+        "Distributors",
+        "Wholesalers",
+        "Spas & hammams",
+        "Private-label businesses"
+      ]
+    },
+    "blog": {
+      "eyebrow": "From the journal",
+      "title": "Guides for **buyers and formulators.**",
+      "cta": "All articles"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions buyers **ask us.**",
+      "items": [
+        {
+          "q": "Which plant is your Sidr powder made from?",
+          "a": "Our Sidr powder is made from the leaves of Ziziphus lotus (L.) Lam., the wild jujube native to Morocco. It is not made from Ziziphus spina-christi, which is the species most often sold as Sidr in the Middle East and Asia."
+        },
+        {
+          "q": "Do you supply Sidr powder wholesale?",
+          "a": "Yes. We supply bulk Sidr leaf powder in kilograms to brands, laboratories, importers and distributors. Bulk minimums and packaging depend on the order and are confirmed in your quotation."
+        },
+        {
+          "q": "Where does the Sidr powder come from?",
+          "a": "The leaves come from Morocco, where Ziziphus lotus grows wild in arid and semi-arid regions."
+        },
+        {
+          "q": "What packaging is available?",
+          "a": "We offer bulk packaging for wholesale orders and retail-ready or private-label packs for brands. Exact sizes and materials are confirmed with each quotation."
+        },
+        {
+          "q": "What is the minimum order quantity?",
+          "a": "Private-label orders start at 50 pieces. Minimums for bulk and retail-ready orders are quoted on request, because they depend on the packaging you choose."
+        },
+        {
+          "q": "Which documents can you provide?",
+          "a": "Tell us which documents your market requires when you request a quote, for example a specification sheet, certificate of analysis or certificate of origin. We confirm what is available for your batch before you order."
+        },
+        {
+          "q": "Can I sell Sidr powder under my own brand?",
+          "a": "Yes. Our private-label service covers the powder, packaging selection and your label, starting at 50 pieces."
+        },
+        {
+          "q": "How should Sidr powder be stored?",
+          "a": "Keep it in a closed container in a cool, dry place away from direct sunlight and moisture. Close the pack after each use."
+        },
+        {
+          "q": "Do you ship internationally?",
+          "a": "Yes. We ship worldwide with carriers including DHL, FedEx, Aramex, TNT, EMS and Chronopost. The best option depends on order size and destination."
+        }
+      ]
+    },
+    "finalCta": "Source **authentic Sidr powder** for your business."
+  },
+  "product": {
+    "meta": {
+      "title": "Sidr Leaf Powder (Ziziphus lotus) — Wholesale, Retail & Private Label",
+      "description": "Sidr leaf powder from Moroccan Ziziphus lotus leaves. Specifications, uses, precautions, storage, packaging and private label from 50 pieces. Request a quote."
+    },
+    "eyebrow": "Sidr powder · Ziziphus lotus",
+    "name": "Sidr Leaf Powder",
+    "short": "Finely ground leaves of Moroccan Ziziphus lotus, the wild jujube known locally as sedra. A single botanical ingredient for natural hair care and cosmetic formulation.",
+    "lead": "Finely ground leaves of Moroccan Ziziphus lotus. A single botanical ingredient used in traditional hair washing, powdered masks and natural cosmetic formulations. Supplied in bulk, retail-ready and private-label formats.",
+    "galleryLabel": "Product images",
+    "specs": [
+      {
+        "k": "Botanical name",
+        "v": "Ziziphus lotus (L.) Lam."
+      },
+      {
+        "k": "Plant family",
+        "v": "Rhamnaceae"
+      },
+      {
+        "k": "Common names",
+        "v": "Sidr, sedra, wild jujube, lotus jujube"
+      },
+      {
+        "k": "Plant part",
+        "v": "Leaves"
+      },
+      {
+        "k": "Origin",
+        "v": "Morocco"
+      },
+      {
+        "k": "Form",
+        "v": "Dried, finely ground powder"
+      },
+      {
+        "k": "INCI name",
+        "v": "To be confirmed — available on request"
+      },
+      {
+        "k": "Particle size",
+        "v": "Available on request"
+      },
+      {
+        "k": "Shelf life",
+        "v": "Available on request"
+      },
+      {
+        "k": "Private-label MOQ",
+        "v": "50 pieces"
+      }
+    ],
+    "formatsTitle": "Supply formats",
+    "formats": {
+      "bulk": {
+        "name": "Bulk",
+        "moq": "MOQ on request"
+      },
+      "retail": {
+        "name": "Retail-ready",
+        "moq": "MOQ on request"
+      },
+      "privateLabel": {
+        "name": "Private label",
+        "moq": "From 50 pieces"
+      }
+    },
+    "quoteCta": "Request a quote",
+    "waText": "Hello, I would like specifications and a quotation for Sidr Leaf Powder (Ziziphus lotus).",
+    "docsNote": "Specification sheet and batch documents: tell us what your market requires and we confirm availability before you order.",
+    "detailsLabel": "Product details",
+    "onThisPage": "On this page",
+    "schemaCategory": "Cosmetic botanical ingredient",
+    "sections": [
+      {
+        "id": "description",
+        "title": "Product description",
+        "paragraphs": [
+          "Our Sidr Leaf Powder is made from the leaves of Ziziphus lotus, a thorny shrub of the buckthorn family that grows wild across Morocco’s arid and semi-arid regions. The leaves are dried, then ground and sieved into a fine powder.",
+          "It is a single-ingredient botanical powder. Customers use it as it is, mixed with water, or as a raw material in their own hair and body care products."
+        ]
+      },
+      {
+        "id": "botanical-identity",
+        "title": "Botanical identity",
+        "paragraphs": [
+          "“Sidr” is a trade name, not a species. Powders sold as Sidr may come from Ziziphus lotus, Ziziphus spina-christi, Ziziphus jujuba or other Ziziphus species. They are related, but they are not the same plant.",
+          "Our powder is made only from Ziziphus lotus (L.) Lam. If your label or regulatory file needs an INCI name, ask us: we confirm the correct designation for this species rather than borrowing the INCI name of another Ziziphus."
+        ]
+      },
+      {
+        "id": "characteristics",
+        "title": "Physical characteristics",
+        "paragraphs": [
+          "A fine, green to olive-green leaf powder with a mild herbal smell. It disperses in water and forms a smooth paste. Colour can vary slightly between harvests, as with any natural leaf product."
+        ]
+      },
+      {
+        "id": "applications",
+        "title": "Cosmetic applications",
+        "paragraphs": [
+          "Sidr leaf powder is used as a rinse-off cosmetic ingredient in:"
+        ],
+        "list": [
+          "Botanical hair washes and powder shampoos",
+          "Pre-wash and rinse-off hair masks",
+          "Herbal powder blends with clays or other plant powders",
+          "Body washes and hammam-style rituals"
+        ]
+      },
+      {
+        "id": "traditional-uses",
+        "title": "Traditional uses",
+        "paragraphs": [
+          "In North Africa and the Middle East, Sidr leaves have long been crushed and mixed with water to wash hair and body. These are traditional uses. They show how the plant has been valued, but they are not clinical proof of any effect."
+        ]
+      },
+      {
+        "id": "usage",
+        "title": "Usage considerations",
+        "paragraphs": [
+          "There is no single correct ratio. Most users mix the powder with lukewarm water into a smooth paste, apply it to damp hair and scalp, leave it briefly, then rinse thoroughly. The powder does not foam like a synthetic shampoo.",
+          "Brands should set their own instructions, use rates and claims for finished products, based on their own testing and the rules of their market."
+        ]
+      },
+      {
+        "id": "precautions",
+        "title": "Precautions",
+        "paragraphs": [
+          "For external use only. Avoid contact with the eyes; if contact occurs, rinse with plenty of water. Stop use if irritation occurs. Keep out of reach of children. Like any plant material, Sidr can cause sensitivity in some people."
+        ]
+      },
+      {
+        "id": "storage",
+        "title": "Storage",
+        "paragraphs": [
+          "Store in a tightly closed container in a cool, dry place, away from direct sunlight and moisture. Moisture causes clumping and shortens the life of the powder. Shelf life for your batch is confirmed on request."
+        ]
+      },
+      {
+        "id": "packaging",
+        "title": "Packaging, wholesale and private label",
+        "paragraphs": [
+          "Bulk orders are supplied in kilograms. Retail-ready and private-label orders are supplied in pieces. Private-label orders start at 50 pieces. Bulk and retail-ready minimums, and the available pack sizes and materials, are quoted for each order."
+        ]
+      },
+      {
+        "id": "documentation",
+        "title": "Technical documentation",
+        "paragraphs": [
+          "Tell us which documents your market requires, for example a specification sheet, certificate of analysis, safety data sheet or certificate of origin. We confirm what we can provide for your batch before you place an order."
+        ]
+      }
+    ],
+    "patchTest": "Before first use, test a small amount on the inner arm and wait 24 hours. Do not use on broken or irritated skin.",
+    "faqTitle": "Product questions",
+    "faq": [
+      {
+        "q": "Is this the same as Ziziphus spina-christi Sidr powder?",
+        "a": "No. Our powder is made from Ziziphus lotus. Ziziphus spina-christi is a related species that is often sold as Sidr in the Middle East and Asia. The two should not be labelled as the same ingredient."
+      },
+      {
+        "q": "Does it contain additives?",
+        "a": "The product is supplied as ground Sidr leaves only. Ask for the specification sheet for your batch to confirm its composition."
+      },
+      {
+        "q": "Is it certified organic?",
+        "a": "We do not currently claim organic certification for this product."
+      },
+      {
+        "q": "Can I get a sample?",
+        "a": "Yes. Samples can be arranged for professional buyers before an order. Ask in your quote request."
+      },
+      {
+        "q": "What is the minimum order?",
+        "a": "Private-label orders start at 50 pieces. Bulk and retail-ready minimums are quoted per order."
+      }
+    ],
+    "relatedTitle": "Learn more about Sidr"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Sidr Powder Products — Bulk, Retail-Ready & Private Label Supply",
+      "description": "Sidr leaf powder from Moroccan Ziziphus lotus in three supply formats: bulk (kg), retail-ready packs and private label from 50 pieces. Compare and request a quote."
+    },
+    "title": "Sidr powder, in the format **your business needs.**",
+    "intro": "We supply one product, Sidr leaf powder from Moroccan Ziziphus lotus, in three formats for brands, distributors and private-label businesses.",
+    "highlights": [
+      "Single species: Ziziphus lotus (L.) Lam.",
+      "Leaves from Morocco, dried and finely ground",
+      "Bulk, retail-ready and private-label supply",
+      "Private label from 50 pieces"
+    ],
+    "viewProduct": "View full specifications",
+    "requestSpecs": "Request specifications",
+    "compare": {
+      "eyebrow": "Supply formats",
+      "title": "Compare **bulk, retail and private label.**",
+      "intro": "The powder is the same in every format. What changes is the unit, the packaging and who it is designed for.",
+      "feature": "Feature",
+      "rows": [
+        {
+          "label": "Unit",
+          "bulk": "Kilograms",
+          "retail": "Pieces",
+          "privateLabel": "Pieces"
+        },
+        {
+          "label": "Minimum order",
+          "bulk": "On request",
+          "retail": "On request",
+          "privateLabel": "From 50 pieces"
+        },
+        {
+          "label": "Packaging",
+          "bulk": "Bulk packaging, confirmed per order",
+          "retail": "Consumer packs, sizes on request",
+          "privateLabel": "Packaging selection with your label"
+        },
+        {
+          "label": "Branding",
+          "bulk": "Unbranded",
+          "retail": "Ready to sell",
+          "privateLabel": "Your brand"
+        },
+        {
+          "label": "Best for",
+          "bulk": "Manufacturers, laboratories, repackers, distributors",
+          "retail": "Retailers, spas, hammams",
+          "privateLabel": "New and growing hair care brands"
+        }
+      ],
+      "note": "Prices depend on format, quantity, packaging and destination, and are quoted individually."
+    },
+    "faqTitle": "Ordering **questions**",
+    "faq": [
+      {
+        "q": "Why is there only one product?",
+        "a": "We specialise in Sidr. Rather than list the same powder several times, we offer one well-documented product in the formats buyers need."
+      },
+      {
+        "q": "How do I get a price?",
+        "a": "Send a quote request with your format, quantity, packaging preferences and destination country. Prices are quoted per order."
+      },
+      {
+        "q": "Can you supply dried whole leaves?",
+        "a": "Ask us. We only list formats we can supply consistently, and we will confirm availability with your quotation."
+      }
+    ]
+  },
+  "privateLabel": {
+    "meta": {
+      "title": "Private Label Sidr Powder — Build Your Own Natural Hair Care Brand",
+      "description": "Launch your own Sidr powder brand. Private label from 50 pieces: Moroccan Ziziphus lotus powder, packaging selection, custom labels, samples and export."
+    },
+    "eyebrow": "Private label",
+    "title": "Private Label Sidr Powder — **Build Your Own Natural Hair Care Brand.**",
+    "intro": "Put your name on Sidr leaf powder from Moroccan Ziziphus lotus. We supply the powder, help you choose packaging and apply your label, so you can launch without building your own supply chain.",
+    "ctaStart": "Start your project",
+    "ctaProcess": "See how it works",
+    "moqBadge": {
+      "label": "Private-label minimum",
+      "value": "50 pcs",
+      "text": "A low starting quantity for testing a new product or market."
+    },
+    "services": {
+      "eyebrow": "What we provide",
+      "title": "From powder to **branded product.**",
+      "text": "The scope of each project is confirmed in your quotation.",
+      "items": [
+        {
+          "title": "Sidr powder sourcing",
+          "text": "Ziziphus lotus leaf powder from Morocco, from a single, identified species."
+        },
+        {
+          "title": "Ready-to-brand formats",
+          "text": "The powder packed in consumer formats suitable for your label."
+        },
+        {
+          "title": "Packaging selection",
+          "text": "Choose from the packaging options available for your order quantity."
+        },
+        {
+          "title": "Custom labelling",
+          "text": "Your label and brand applied to the packaging you choose."
+        },
+        {
+          "title": "Samples",
+          "text": "Samples before production, so you can check the powder and the packaging."
+        },
+        {
+          "title": "Quality documents",
+          "text": "Documents for your market, confirmed before you order."
+        },
+        {
+          "title": "Order preparation",
+          "text": "Packing and preparation of your branded units for shipment."
+        },
+        {
+          "title": "International shipping",
+          "text": "Delivery worldwide with express and freight carriers."
+        }
+      ]
+    },
+    "moq": {
+      "eyebrow": "Minimum order quantities",
+      "title": "Clear minimums, **by format.**",
+      "text": "Each format has its own minimum. We do not apply one figure to everything.",
+      "cols": {
+        "format": "Format",
+        "unit": "Measured in",
+        "moq": "Minimum"
+      },
+      "rows": [
+        {
+          "format": "Private label",
+          "unit": "Pieces",
+          "moq": "50 pieces"
+        },
+        {
+          "format": "Retail-ready",
+          "unit": "Pieces",
+          "moq": "On request"
+        },
+        {
+          "format": "Bulk",
+          "unit": "Kilograms",
+          "moq": "On request"
+        }
+      ],
+      "note": "Some packaging types have their own minimums. We confirm these in your quotation."
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "Seven steps to **your own Sidr product.**",
+      "text": "Each project follows the same clear sequence, adapted to your requirements.",
+      "step": "Step {n}",
+      "steps": [
+        {
+          "title": "Share your requirements",
+          "text": "Tell us your market, target quantity, budget range and timing."
+        },
+        {
+          "title": "Select the format",
+          "text": "We agree the powder format and fill quantity for your product."
+        },
+        {
+          "title": "Choose packaging",
+          "text": "Select packaging from the options available for your quantity."
+        },
+        {
+          "title": "Review labelling",
+          "text": "Send your artwork. We check placement and print requirements with you."
+        },
+        {
+          "title": "Confirm specifications and quote",
+          "text": "You receive the specifications, documents list and final quotation."
+        },
+        {
+          "title": "Approve the order",
+          "text": "After approval and payment terms, your units are prepared."
+        },
+        {
+          "title": "Arrange shipping",
+          "text": "We ship with the carrier that suits your volume and destination."
+        }
+      ]
+    },
+    "form": {
+      "title": "Start your **private-label project.**",
+      "text": "The more detail you give, the more precise our first answer will be.",
+      "checklist": [
+        "Your target market and country",
+        "Approximate number of units",
+        "Preferred packaging type and size",
+        "Whether your label artwork is ready"
+      ]
+    },
+    "faqTitle": "Private-label **questions**",
+    "faq": [
+      {
+        "q": "What is the minimum for private label?",
+        "a": "Private-label orders start at 50 pieces. Some packaging options may need a higher quantity; we confirm this in your quotation."
+      },
+      {
+        "q": "Do you design labels?",
+        "a": "We apply your label to the packaging. If you do not have artwork yet, tell us in your request and we will explain the options."
+      },
+      {
+        "q": "Can I see samples first?",
+        "a": "Yes. Samples can be arranged before production."
+      },
+      {
+        "q": "Who is responsible for product claims and compliance?",
+        "a": "As the brand owner, you are responsible for the claims on your label and for compliance with the cosmetic rules of the market where you sell. We provide the product information and documents you need for that work."
+      }
+    ]
+  },
+  "benefits": {
+    "meta": {
+      "title": "Sidr Powder Benefits for Hair, Scalp and Natural Cosmetic Care",
+      "description": "What Sidr powder is, what its traditional uses are, and what the evidence supports for hair and skin care. How to use it, safety, Sidr vs henna and vs shampoo."
+    },
+    "eyebrow": "Benefits guide",
+    "title": "Sidr Powder Benefits for **Hair, Scalp and Natural Cosmetic Care.**",
+    "intro": "A clear guide to what Sidr powder is, how it is traditionally used, what research says, and where the evidence stops.",
+    "reviewed": "Content reviewed {date}",
+    "toc": "On this page",
+    "asideTitle": "Sidr Leaf Powder",
+    "asideText": "Moroccan Ziziphus lotus leaf powder, in bulk and private label.",
+    "asideCta": "View the product",
+    "relatedTitle": "Go deeper"
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact & Request a Quote — Sidr Powder Wholesale and Private Label",
+      "description": "Request a quote for Sidr leaf powder in bulk, retail-ready or private-label format. Email, phone and WhatsApp contact for professional buyers."
+    },
+    "title": "Request a **quote.**",
+    "intro": "Tell us what you need: format, quantity, packaging and destination. We reply by email with specifications and pricing.",
+    "email": "Email",
+    "phone": "Telephone",
+    "whatsappValue": "Message us on WhatsApp",
+    "waText": "Hello, I have a question about Sidr powder.",
+    "address": "Location",
+    "addressValue": "Morocco",
+    "company": "Orders and quotations are handled through orders@moroccanorganica.com.",
+    "formTitle": "Quote request form"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How Sidr Powder collects and uses personal data sent through this website."
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "description": "Terms of use of the Sidr Powder website and general conditions for quotations."
+    }
+  }
+}

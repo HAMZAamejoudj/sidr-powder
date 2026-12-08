@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "defaultTitle": "Sidr Powder — Poudre de feuilles de sidr (Ziziphus lotus) du Maroc, en gros et en marque blanche",
+    "defaultDescription": "Fournisseur spécialisé de poudre de feuilles de sidr issue du Ziziphus lotus marocain, pour les marques cosmétiques, les distributeurs et les projets en marque blanche."
+  },
+  "common": {
+    "availableOnRequest": "Disponible sur demande"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "privateLabel": "Marque blanche",
+    "benefits": "Bienfaits",
+    "blog": "Blog",
+    "contact": "Contact",
+    "quote": "Demander un devis",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer le menu",
+    "main": "Navigation principale",
+    "language": "Langue",
+    "homeAria": "Sidr Powder — accueil",
+    "skip": "Aller au contenu",
+    "breadcrumb": "Fil d’Ariane"
+  },
+  "footer": {
+    "about": "Une source spécialisée de poudre de feuilles de sidr issue du Ziziphus lotus marocain, proposée en vrac, en conditionnement prêt à la vente et en marque blanche aux marques et aux distributeurs.",
+    "partOf": "Site partenaire :",
+    "navTitle": "Explorer",
+    "contactTitle": "Contact",
+    "address": "Maroc",
+    "paymentTitle": "Moyens de paiement",
+    "shippingTitle": "Transporteurs",
+    "payment": {
+      "Bank transfer": "Virement bancaire",
+      "Western Union": "Western Union",
+      "MoneyGram": "MoneyGram",
+      "Wise": "Wise",
+      "Credit card": "Carte bancaire"
+    },
+    "rights": "Tous droits réservés.",
+    "languages": "Langues",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions générales"
+  },
+  "cta": {
+    "title": "Approvisionnez-vous en **poudre de sidr authentique** pour votre activité.",
+    "text": "Indiquez-nous le format, la quantité et la destination souhaités. Nous vous répondons avec les spécifications, les options de conditionnement et un devis.",
+    "quote": "Demander un devis",
+    "email": "Nous écrire",
+    "waText": "Bonjour, je souhaiterais recevoir un devis pour de la poudre de feuilles de sidr."
+  },
+  "notFound": {
+    "title": "Cette page est introuvable.",
+    "text": "Le lien est peut-être obsolète, ou la page a pu être déplacée lors de la mise à jour de notre site.",
+    "home": "Retour à l’accueil",
+    "products": "Voir le produit",
+    "blog": "Lire le journal"
+  },
+  "images": {
+    "hero1": "Poudre de feuilles de sidr à côté de feuilles séchées de Ziziphus lotus",
+    "hero2": "Poudre de feuilles de sidr en vrac préparée pour la vente en gros",
+    "hero3": "Pots en marque blanche pour une gamme capillaire à base de sidr",
+    "product": "Poudre de feuilles de sidr issue des feuilles de Ziziphus lotus",
+    "productTexture": "Gros plan sur la texture fine de la poudre de feuilles de sidr",
+    "leaves": "Feuilles séchées de l’arbuste Ziziphus lotus (sidr)",
+    "bulk": "Poudre de sidr en vrac, en sacs prêts pour l’export",
+    "privateLabel": "Emballage personnalisé en marque blanche pour la poudre de sidr",
+    "blog1": "Feuilles de Ziziphus lotus",
+    "blog2": "Poudre de sidr utilisée dans une routine capillaire",
+    "blog3": "Poudre botanique en vrac pour l’approvisionnement",
+    "blog4": "Conditionnements pour la formulation cosmétique"
+  },
+  "slider": {
+    "label": "À la une",
+    "choose": "Choisir une diapositive",
+    "goTo": "Afficher la diapositive {n}",
+    "prev": "Diapositive précédente",
+    "next": "Diapositive suivante",
+    "pause": "Mettre en pause le défilement automatique",
+    "play": "Lancer le défilement automatique",
+    "status": "Diapositive {n} sur {total}",
+    "slides": [
+      {
+        "eyebrow": "Ziziphus lotus · Maroc",
+        "title": "Poudre de sidr authentique. **Ancrée dans la nature.**",
+        "text": "Poudre de feuilles de sidr issue du Ziziphus lotus marocain, pour les soins capillaires naturels, les applications cosmétiques professionnelles et les acheteurs en gros à l’international.",
+        "primary": "Découvrir nos produits",
+        "secondary": "Demander un devis",
+        "alt": "Poudre de feuilles de sidr à côté de feuilles séchées de Ziziphus lotus"
+      },
+      {
+        "eyebrow": "Vente en gros et en vrac",
+        "title": "Un approvisionnement botanique fiable **pour votre activité.**",
+        "text": "Découvrez nos formats d’approvisionnement en poudre de sidr, nos options de conditionnement et nos solutions pour les marques cosmétiques, les distributeurs et les professionnels de la beauté.",
+        "primary": "Voir les options d’approvisionnement",
+        "secondary": "Demander les spécifications",
+        "alt": "Poudre de feuilles de sidr en vrac préparée pour la vente en gros"
+      },
+      {
+        "eyebrow": "Marque blanche dès 50 pièces",
+        "title": "Soins capillaires naturels. **Votre propre marque.**",
+        "text": "Créez votre propre gamme beauté à base de sidr grâce à un conditionnement personnalisé et à nos solutions en marque blanche.",
+        "primary": "Découvrir la marque blanche",
+        "secondary": "Lancer votre projet",
+        "alt": "Pots en marque blanche pour une gamme capillaire à base de sidr"
+      }
+    ]
+  },
+  "forms": {
+    "required": "Les champs marqués d’un * sont obligatoires.",
+    "optional": "facultatif",
+    "fields": {
+      "name": "Nom et prénom",
+      "company": "Nom de l’entreprise",
+      "email": "E-mail professionnel",
+      "country": "Pays",
+      "phone": "Téléphone",
+      "supply": "Type d’approvisionnement",
+      "quantity": "Quantité estimée",
+      "packaging": "Préférences de conditionnement",
+      "privateLabel": "Exigences pour la marque blanche",
+      "message": "Message"
+    },
+    "supply": {
+      "bulk": "Vrac (kg)",
+      "retail": "Conditionnements prêts à la vente (pièces)",
+      "privateLabel": "Marque blanche (pièces)",
+      "notSure": "Je ne sais pas encore"
+    },
+    "errors": {
+      "name": "Veuillez saisir vos nom et prénom.",
+      "company": "Veuillez saisir le nom de votre entreprise.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "country": "Veuillez indiquer votre pays.",
+      "phone": "Utilisez uniquement des chiffres, des espaces et les caractères + ( ) -.",
+      "supply": "Veuillez choisir un type d’approvisionnement.",
+      "message": "Veuillez ajouter un court message (10 caractères minimum).",
+      "consent": "Veuillez confirmer que vous acceptez d’être contacté.",
+      "tooLong": "Cette saisie est trop longue."
+    },
+    "consent": "J’accepte que Sidr Powder utilise ces informations pour répondre à ma demande, conformément à la <link>politique de confidentialité</link>.",
+    "submit": "Envoyer la demande de devis",
+    "submitPl": "Envoyer la demande en marque blanche",
+    "sending": "Envoi en cours…",
+    "response": "Nous répondons par e-mail.",
+    "successTitle": "Merci, votre demande a bien été envoyée.",
+    "successText": "Notre équipe a bien reçu votre message et vous répondra par e-mail. Si votre demande est urgente, vous pouvez aussi nous contacter sur WhatsApp.",
+    "another": "Envoyer une autre demande",
+    "errorText": "Votre demande n’a pas pu être envoyée. Veuillez réessayer ou écrire directement à orders@moroccanorganica.com.",
+    "unconfigured": "L’envoi du formulaire en ligne n’est pas encore configuré. Écrivez-nous à orders@moroccanorganica.com ou contactez-nous sur WhatsApp : votre demande nous parviendra par ce biais."
+  },
+  "blogList": {
+    "meta": {
+      "title": "Journal Sidr Powder — Guides qualité, usage et approvisionnement",
+      "description": "Des guides rigoureux sur la poudre de sidr : identité botanique, usage capillaire, contrôle qualité, achat en gros, marque blanche et formulation cosmétique."
+    },
+    "title": "Le **journal** du sidr",
+    "intro": "Des guides pratiques et sourcés pour celles et ceux qui utilisent, formulent, achètent et vendent de la poudre de sidr.",
+    "featured": "À la une",
+    "read": "Lire l’article",
+    "all": "Tous les sujets",
+    "filterLabel": "Filtrer les articles par sujet",
+    "search": "Rechercher un article",
+    "count": "{n, plural, one {# article affiché} other {# articles affichés}}",
+    "empty": "Aucun article ne correspond à votre recherche.",
+    "readingTime": "{m} min de lecture",
+    "categories": {
+      "botany": "Botanique",
+      "usage": "Soin capillaire",
+      "sourcing": "Approvisionnement",
+      "formulation": "Formulation"
+    }
+  },
+  "article": {
+    "by": "Par",
+    "author": "L’équipe éditoriale Sidr Powder",
+    "updated": "mis à jour le",
+    "toc": "Dans cet article",
+    "coverAlt": "Illustration de l’article : {title}",
+    "related": "Articles associés",
+    "productBox": "Dans notre gamme",
+    "productTitle": "Poudre de feuilles de sidr — Ziziphus lotus",
+    "productText": "Poudre de feuilles de sidr d’origine unique marocaine, disponible en vrac, en conditionnement prêt à la vente et en marque blanche.",
+    "productCta": "Voir les spécifications",
+    "quoteCta": "Demander un devis",
+    "disclaimer": "Cet article fournit des informations générales sur un ingrédient cosmétique. Il ne constitue pas un avis médical. Les personnes souffrant d’une affection du cuir chevelu ou de la peau doivent consulter un professionnel de santé qualifié."
+  },
+  "home": {
+    "meta": {
+      "title": "Fournisseur de poudre de sidr du Maroc — En gros et marque blanche",
+      "description": "Poudre de feuilles de sidr (Ziziphus lotus) du Maroc : vrac, conditionnement prêt à la vente et marque blanche dès 50 pièces pour marques et distributeurs."
+    },
+    "trust": {
+      "label": "Pourquoi travailler avec nous",
+      "items": [
+        {
+          "title": "Ziziphus lotus",
+          "text": "Origine botanique confirmée"
+        },
+        {
+          "title": "Origine marocaine",
+          "text": "Feuilles récoltées au Maroc"
+        },
+        {
+          "title": "Vente en vrac",
+          "text": "Quantités au kilo"
+        },
+        {
+          "title": "Marque blanche",
+          "text": "Dès 50 pièces"
+        },
+        {
+          "title": "Expédition internationale",
+          "text": "DHL, FedEx, Aramex et autres"
+        },
+        {
+          "title": "Documentation",
+          "text": "Spécifications sur demande"
+        }
+      ]
+    },
+    "products": {
+      "eyebrow": "Notre produit",
+      "title": "Un seul ingrédient, **travaillé avec soin.**",
+      "text": "Nous nous consacrons à un seul produit : la poudre de feuilles de sidr issue du Ziziphus lotus marocain. Plutôt qu’un long catalogue, nous la proposons dans les formats dont les acheteurs professionnels ont réellement besoin.",
+      "formats": {
+        "bulk": {
+          "name": "Vente en vrac",
+          "moq": "Minimum de commande sur demande"
+        },
+        "retail": {
+          "name": "Conditionnements prêts à la vente",
+          "moq": "Minimum de commande sur demande"
+        },
+        "privateLabel": {
+          "name": "Marque blanche",
+          "moq": "Dès 50 pièces"
+        }
+      },
+      "cta": "Voir la fiche produit",
+      "all": "Comparer les formats"
+    },
+    "what": {
+      "eyebrow": "Qu’est-ce que la poudre de sidr ?",
+      "title": "Une poudre de feuilles à la **longue tradition de lavage.**",
+      "paragraphs": [
+        "La poudre de sidr est obtenue en séchant puis en broyant finement les feuilles d’arbustes et d’arbres du genre Ziziphus. La nôtre provient du Ziziphus lotus, le jujubier sauvage d’Afrique du Nord, appelé sedra au Maroc.",
+        "Les feuilles contiennent naturellement des saponines, des composés végétaux qui forment une légère mousse au contact de l’eau. C’est ce qui explique l’usage ancien du sidr comme lavant traditionnel pour les cheveux et le corps en Afrique du Nord et au Moyen-Orient.",
+        "Plusieurs espèces de Ziziphus sont vendues sous le nom de « sidr », et elles ne sont pas interchangeables. Connaître l’espèce exacte est essentiel pour l’étiquetage, la documentation et la formulation."
+      ],
+      "tableCaption": "Identité botanique de notre poudre de sidr",
+      "facts": [
+        {
+          "k": "Nom botanique",
+          "v": "Ziziphus lotus (L.) Lam."
+        },
+        {
+          "k": "Famille",
+          "v": "Rhamnaceae"
+        },
+        {
+          "k": "Partie de la plante",
+          "v": "Feuilles"
+        },
+        {
+          "k": "Origine",
+          "v": "Maroc"
+        },
+        {
+          "k": "Forme",
+          "v": "Poudre de feuilles séchées et broyées"
+        }
+      ],
+      "cta": "Lire le guide complet des bienfaits"
+    },
+    "applications": {
+      "eyebrow": "Soin des cheveux et du cuir chevelu",
+      "title": "La place du sidr dans les **soins capillaires naturels.**",
+      "text": "La poudre de sidr s’utilise comme ingrédient cosmétique, et non comme un traitement. Voici les applications dans lesquelles on la retrouve le plus souvent.",
+      "note": "Un usage traditionnel n’équivaut pas à une preuve clinique. Nous décrivons la manière dont le sidr est utilisé en soin cosmétique ; nous n’affirmons pas qu’il traite la chute des cheveux, les pellicules ni aucune affection du cuir chevelu.",
+      "items": [
+        {
+          "title": "Lavage botanique",
+          "text": "Mélangé à de l’eau pour former une pâte, le sidr offre un lavage doux et peu moussant. Son action lavante provient des saponines naturellement présentes."
+        },
+        {
+          "title": "Masques capillaires en poudre",
+          "text": "Utilisé seul ou associé à d’autres poudres végétales et à des huiles, en masque avant shampooing ou à rincer."
+        },
+        {
+          "title": "Rituels de lavage traditionnels",
+          "text": "Un lavant ancestral des soins du cheveu et du corps en Afrique du Nord et au Moyen-Orient, souvent préparé à la maison ou au hammam."
+        },
+        {
+          "title": "Formulations capillaires",
+          "text": "Utilisé par les marques dans les shampooings en poudre, les mélanges d’argiles et de plantes et les produits à rincer, où sa texture et son identité font partie de l’histoire du produit."
+        },
+        {
+          "title": "Approvisionnement professionnel en ingrédients",
+          "text": "Acheté par des laboratoires et des marques qui ont besoin d’une poudre de sidr traçable, issue d’une seule espèce, pour leurs propres développements."
+        }
+      ]
+    },
+    "sourcing": {
+      "eyebrow": "Approvisionnement et qualité",
+      "title": "De la feuille marocaine à la **poudre fine.**",
+      "text": "La poudre de feuilles de sidr est un produit simple : sa qualité dépend donc du soin apporté à chaque étape.",
+      "steps": [
+        {
+          "title": "Sélection des feuilles",
+          "text": "Les feuilles de Ziziphus lotus sont récoltées puis séparées des brindilles, des épines et des corps étrangers."
+        },
+        {
+          "title": "Séchage",
+          "text": "Les feuilles sont séchées avant le broyage, afin que la poudre reste stable pendant le stockage."
+        },
+        {
+          "title": "Broyage et tamisage",
+          "text": "Les feuilles séchées sont broyées puis tamisées pour obtenir une poudre fine et homogène, qui se mélange facilement à l’eau."
+        },
+        {
+          "title": "Conditionnement et identification des lots",
+          "text": "La poudre est conditionnée dans le format commandé ; les informations de lot sont fournies avec la documentation, sur demande."
+        }
+      ],
+      "disclaimer": "Les données propres à chaque lot, comme la granulométrie, l’humidité ou la microbiologie, sont communiquées sur demande avec chaque devis. Nous ne publions que ce que nous pouvons documenter."
+    },
+    "commercial": {
+      "label": "Vente en gros et marque blanche",
+      "wholesale": {
+        "eyebrow": "Vente en gros",
+        "title": "Poudre de sidr en vrac pour **marques et distributeurs.**",
+        "text": "Pour les fabricants, importateurs et grossistes qui reconditionnent ou formulent. Les quantités sont chiffrées au kilo.",
+        "points": [
+          "Quantités en vrac au kilo",
+          "Conditionnement et minimum de commande chiffrés à chaque commande",
+          "Export par transporteur express ou fret"
+        ],
+        "cta": "Voir les options d’approvisionnement"
+      },
+      "privateLabel": {
+        "eyebrow": "Marque blanche",
+        "title": "Votre marque sur un **sidr authentique.**",
+        "text": "Lancez une poudre de sidr sous votre propre marque sans construire de chaîne d’approvisionnement. Commandes à partir de 50 pièces.",
+        "points": [
+          "Marque blanche dès 50 pièces",
+          "Choix du conditionnement et étiquettes personnalisées",
+          "Échantillons avant production"
+        ],
+        "cta": "Découvrir la marque blanche"
+      }
+    },
+    "industries": {
+      "eyebrow": "Nos clients",
+      "title": "Pensé pour les **acheteurs professionnels.**",
+      "items": [
+        "Marques de soins capillaires",
+        "Laboratoires cosmétiques",
+        "Distributeurs de cosmétiques naturels",
+        "Importateurs",
+        "Distributeurs",
+        "Grossistes",
+        "Spas et hammams",
+        "Entreprises en marque blanche"
+      ]
+    },
+    "blog": {
+      "eyebrow": "Le journal",
+      "title": "Des guides pour **acheteurs et formulateurs.**",
+      "cta": "Tous les articles"
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Les questions que **nos clients nous posent.**",
+      "items": [
+        {
+          "q": "De quelle plante votre poudre de sidr est-elle issue ?",
+          "a": "Notre poudre de sidr est obtenue à partir des feuilles de Ziziphus lotus (L.) Lam., le jujubier sauvage originaire du Maroc. Elle n’est pas issue du Ziziphus spina-christi, l’espèce la plus souvent vendue sous le nom de sidr au Moyen-Orient et en Asie."
+        },
+        {
+          "q": "Vendez-vous de la poudre de sidr en gros ?",
+          "a": "Oui. Nous fournissons de la poudre de feuilles de sidr en vrac, au kilo, aux marques, laboratoires, importateurs et distributeurs. Les minimums et le conditionnement dépendent de la commande et sont confirmés dans votre devis."
+        },
+        {
+          "q": "D’où vient la poudre de sidr ?",
+          "a": "Les feuilles proviennent du Maroc, où le Ziziphus lotus pousse à l’état sauvage dans les régions arides et semi-arides."
+        },
+        {
+          "q": "Quels conditionnements proposez-vous ?",
+          "a": "Nous proposons des conditionnements en vrac pour les commandes en gros, ainsi que des formats prêts à la vente ou en marque blanche pour les marques. Les tailles et matériaux exacts sont confirmés dans chaque devis."
+        },
+        {
+          "q": "Quelle est la quantité minimale de commande ?",
+          "a": "Les commandes en marque blanche commencent à 50 pièces. Les minimums pour le vrac et les conditionnements prêts à la vente sont communiqués sur demande, car ils dépendent du conditionnement choisi."
+        },
+        {
+          "q": "Quels documents pouvez-vous fournir ?",
+          "a": "Lors de votre demande de devis, indiquez-nous les documents exigés sur votre marché, par exemple une fiche de spécifications, un certificat d’analyse ou un certificat d’origine. Nous vous confirmons ce qui est disponible pour votre lot avant la commande."
+        },
+        {
+          "q": "Puis-je vendre de la poudre de sidr sous ma propre marque ?",
+          "a": "Oui. Notre service de marque blanche comprend la poudre, le choix du conditionnement et la pose de votre étiquette, à partir de 50 pièces."
+        },
+        {
+          "q": "Comment conserver la poudre de sidr ?",
+          "a": "Conservez-la dans un récipient fermé, dans un endroit frais et sec, à l’abri de la lumière directe du soleil et de l’humidité. Refermez l’emballage après chaque utilisation."
+        },
+        {
+          "q": "Expédiez-vous à l’international ?",
+          "a": "Oui. Nous expédions dans le monde entier avec des transporteurs tels que DHL, FedEx, Aramex, TNT, EMS et Chronopost. La meilleure option dépend du volume de la commande et de la destination."
+        }
+      ]
+    },
+    "finalCta": "Approvisionnez-vous en **poudre de sidr authentique** pour votre activité."
+  },
+  "product": {
+    "meta": {
+      "title": "Poudre de feuilles de sidr (Ziziphus lotus) — Gros et marque blanche",
+      "description": "Poudre de feuilles de sidr du Maroc (Ziziphus lotus) : spécifications, usages, précautions, conservation, conditionnement, marque blanche dès 50 pièces."
+    },
+    "eyebrow": "Poudre de sidr · Ziziphus lotus",
+    "name": "Poudre de feuilles de sidr",
+    "short": "Feuilles finement broyées de Ziziphus lotus du Maroc, le jujubier sauvage appelé localement sedra. Un ingrédient botanique unique pour les soins capillaires naturels et la formulation cosmétique.",
+    "lead": "Feuilles finement broyées de Ziziphus lotus du Maroc. Un ingrédient botanique unique, utilisé pour le lavage traditionnel des cheveux, les masques en poudre et les formulations cosmétiques naturelles. Disponible en vrac, en conditionnement prêt à la vente et en marque blanche.",
+    "galleryLabel": "Images du produit",
+    "specs": [
+      {
+        "k": "Nom botanique",
+        "v": "Ziziphus lotus (L.) Lam."
+      },
+      {
+        "k": "Famille",
+        "v": "Rhamnaceae"
+      },
+      {
+        "k": "Noms courants",
+        "v": "Sidr, sedra, jujubier sauvage, jujubier lotus"
+      },
+      {
+        "k": "Partie de la plante",
+        "v": "Feuilles"
+      },
+      {
+        "k": "Origine",
+        "v": "Maroc"
+      },
+      {
+        "k": "Forme",
+        "v": "Poudre séchée, finement broyée"
+      },
+      {
+        "k": "Nom INCI",
+        "v": "À confirmer — disponible sur demande"
+      },
+      {
+        "k": "Granulométrie",
+        "v": "Disponible sur demande"
+      },
+      {
+        "k": "Durée de conservation",
+        "v": "Disponible sur demande"
+      },
+      {
+        "k": "Minimum en marque blanche",
+        "v": "50 pièces"
+      }
+    ],
+    "formatsTitle": "Formats d’approvisionnement",
+    "formats": {
+      "bulk": {
+        "name": "Vrac",
+        "moq": "Minimum de commande sur demande"
+      },
+      "retail": {
+        "name": "Prêt à la vente",
+        "moq": "Minimum de commande sur demande"
+      },
+      "privateLabel": {
+        "name": "Marque blanche",
+        "moq": "Dès 50 pièces"
+      }
+    },
+    "quoteCta": "Demander un devis",
+    "waText": "Bonjour, je souhaiterais recevoir les spécifications et un devis pour la poudre de feuilles de sidr (Ziziphus lotus).",
+    "docsNote": "Fiche de spécifications et documents de lot : indiquez-nous ce qu’exige votre marché et nous vous confirmons leur disponibilité avant la commande.",
+    "detailsLabel": "Détails du produit",
+    "onThisPage": "Sur cette page",
+    "schemaCategory": "Ingrédient botanique cosmétique",
+    "sections": [
+      {
+        "id": "description",
+        "title": "Description du produit",
+        "paragraphs": [
+          "Notre poudre de feuilles de sidr est obtenue à partir des feuilles de Ziziphus lotus, un arbuste épineux de la famille du nerprun qui pousse à l’état sauvage dans les régions arides et semi-arides du Maroc. Les feuilles sont séchées, puis broyées et tamisées pour obtenir une poudre fine.",
+          "Il s’agit d’une poudre botanique mono-ingrédient. Nos clients l’utilisent telle quelle, mélangée à de l’eau, ou comme matière première dans leurs propres produits de soin des cheveux et du corps."
+        ]
+      },
+      {
+        "id": "botanical-identity",
+        "title": "Identité botanique",
+        "paragraphs": [
+          "« Sidr » est un nom commercial, pas une espèce. Les poudres vendues sous ce nom peuvent provenir de Ziziphus lotus, Ziziphus spina-christi, Ziziphus jujuba ou d’autres espèces de Ziziphus. Elles sont apparentées, mais il ne s’agit pas de la même plante.",
+          "Notre poudre est exclusivement issue de Ziziphus lotus (L.) Lam. Si votre étiquette ou votre dossier réglementaire nécessite un nom INCI, interrogez-nous : nous confirmons la dénomination correcte pour cette espèce plutôt que d’emprunter le nom INCI d’un autre Ziziphus."
+        ]
+      },
+      {
+        "id": "characteristics",
+        "title": "Caractéristiques physiques",
+        "paragraphs": [
+          "Une poudre de feuilles fine, de couleur verte à vert olive, à l’odeur végétale discrète. Elle se disperse dans l’eau et forme une pâte lisse. La couleur peut légèrement varier d’une récolte à l’autre, comme pour tout produit foliaire naturel."
+        ]
+      },
+      {
+        "id": "applications",
+        "title": "Applications cosmétiques",
+        "paragraphs": [
+          "La poudre de feuilles de sidr s’utilise comme ingrédient cosmétique à rincer dans :"
+        ],
+        "list": [
+          "Les lavants capillaires botaniques et les shampooings en poudre",
+          "Les masques capillaires avant shampooing et à rincer",
+          "Les mélanges de poudres végétales avec des argiles ou d’autres poudres de plantes",
+          "Les nettoyants pour le corps et les rituels inspirés du hammam"
+        ]
+      },
+      {
+        "id": "traditional-uses",
+        "title": "Usages traditionnels",
+        "paragraphs": [
+          "En Afrique du Nord et au Moyen-Orient, les feuilles de sidr sont depuis longtemps écrasées et mélangées à de l’eau pour laver les cheveux et le corps. Il s’agit d’usages traditionnels. Ils montrent l’intérêt porté à la plante, mais ne constituent pas une preuve clinique d’un quelconque effet."
+        ]
+      },
+      {
+        "id": "usage",
+        "title": "Conseils d’utilisation",
+        "paragraphs": [
+          "Il n’existe pas de dosage unique. La plupart des utilisateurs mélangent la poudre à de l’eau tiède pour obtenir une pâte lisse, l’appliquent sur les cheveux et le cuir chevelu humides, laissent poser quelques instants, puis rincent abondamment. La poudre ne mousse pas comme un shampooing synthétique.",
+          "Les marques doivent définir leurs propres modes d’emploi, taux d’utilisation et allégations pour leurs produits finis, en s’appuyant sur leurs propres essais et sur la réglementation de leur marché."
+        ]
+      },
+      {
+        "id": "precautions",
+        "title": "Précautions",
+        "paragraphs": [
+          "Usage externe uniquement. Éviter le contact avec les yeux ; en cas de contact, rincer abondamment à l’eau. Cesser l’utilisation en cas d’irritation. Tenir hors de portée des enfants. Comme toute matière végétale, le sidr peut provoquer une sensibilité chez certaines personnes."
+        ]
+      },
+      {
+        "id": "storage",
+        "title": "Conservation",
+        "paragraphs": [
+          "Conserver dans un récipient hermétiquement fermé, dans un endroit frais et sec, à l’abri de la lumière directe du soleil et de l’humidité. L’humidité forme des grumeaux et réduit la durée de vie de la poudre. La durée de conservation de votre lot est confirmée sur demande."
+        ]
+      },
+      {
+        "id": "packaging",
+        "title": "Conditionnement, vente en gros et marque blanche",
+        "paragraphs": [
+          "Les commandes en vrac sont fournies au kilo. Les commandes prêtes à la vente et en marque blanche sont fournies à la pièce. Les commandes en marque blanche commencent à 50 pièces. Les minimums pour le vrac et le prêt-à-vendre, ainsi que les formats et matériaux d’emballage disponibles, sont chiffrés pour chaque commande."
+        ]
+      },
+      {
+        "id": "documentation",
+        "title": "Documentation technique",
+        "paragraphs": [
+          "Indiquez-nous les documents exigés sur votre marché, par exemple une fiche de spécifications, un certificat d’analyse, une fiche de données de sécurité ou un certificat d’origine. Nous vous confirmons ce que nous pouvons fournir pour votre lot avant que vous ne passiez commande."
+        ]
+      }
+    ],
+    "patchTest": "Avant la première utilisation, appliquez une petite quantité à l’intérieur du bras et attendez 24 heures. Ne pas utiliser sur une peau lésée ou irritée.",
+    "faqTitle": "Questions sur le produit",
+    "faq": [
+      {
+        "q": "S’agit-il de la même poudre de sidr que celle de Ziziphus spina-christi ?",
+        "a": "Non. Notre poudre est issue de Ziziphus lotus. Le Ziziphus spina-christi est une espèce apparentée, souvent vendue sous le nom de sidr au Moyen-Orient et en Asie. Les deux ne doivent pas être étiquetés comme un même ingrédient."
+      },
+      {
+        "q": "Contient-elle des additifs ?",
+        "a": "Le produit est fourni sous forme de feuilles de sidr broyées uniquement. Demandez la fiche de spécifications de votre lot pour en confirmer la composition."
+      },
+      {
+        "q": "Est-elle certifiée biologique ?",
+        "a": "Nous ne revendiquons pas, à ce jour, de certification biologique pour ce produit."
+      },
+      {
+        "q": "Puis-je obtenir un échantillon ?",
+        "a": "Oui. Des échantillons peuvent être prévus pour les acheteurs professionnels avant une commande. Précisez-le dans votre demande de devis."
+      },
+      {
+        "q": "Quel est le minimum de commande ?",
+        "a": "Les commandes en marque blanche commencent à 50 pièces. Les minimums pour le vrac et le prêt-à-vendre sont chiffrés à chaque commande."
+      }
+    ],
+    "relatedTitle": "En savoir plus sur le sidr"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Poudre de sidr en gros, en vrac et en marque blanche | Produits",
+      "description": "Poudre de feuilles de sidr (Ziziphus lotus) du Maroc en trois formats : vrac au kilo, prêt à la vente, marque blanche dès 50 pièces. Demandez un devis."
+    },
+    "title": "La poudre de sidr, au format **dont votre activité a besoin.**",
+    "intro": "Nous fournissons un seul produit, la poudre de feuilles de sidr issue du Ziziphus lotus marocain, en trois formats destinés aux marques, aux distributeurs et aux entreprises en marque blanche.",
+    "highlights": [
+      "Une seule espèce : Ziziphus lotus (L.) Lam.",
+      "Feuilles du Maroc, séchées et finement broyées",
+      "Vrac, prêt à la vente et marque blanche",
+      "Marque blanche dès 50 pièces"
+    ],
+    "viewProduct": "Voir toutes les spécifications",
+    "requestSpecs": "Demander les spécifications",
+    "compare": {
+      "eyebrow": "Formats d’approvisionnement",
+      "title": "Comparez **vrac, prêt à la vente et marque blanche.**",
+      "intro": "La poudre est la même dans tous les formats. Ce qui change, c’est l’unité, le conditionnement et la clientèle visée.",
+      "feature": "Critère",
+      "rows": [
+        {
+          "label": "Unité",
+          "bulk": "Kilos",
+          "retail": "Pièces",
+          "privateLabel": "Pièces"
+        },
+        {
+          "label": "Minimum de commande",
+          "bulk": "Sur demande",
+          "retail": "Sur demande",
+          "privateLabel": "Dès 50 pièces"
+        },
+        {
+          "label": "Conditionnement",
+          "bulk": "Conditionnement vrac, confirmé à chaque commande",
+          "retail": "Formats grand public, tailles sur demande",
+          "privateLabel": "Choix du conditionnement avec votre étiquette"
+        },
+        {
+          "label": "Marque",
+          "bulk": "Sans marque",
+          "retail": "Prêt à vendre",
+          "privateLabel": "Votre marque"
+        },
+        {
+          "label": "Idéal pour",
+          "bulk": "Fabricants, laboratoires, reconditionneurs, distributeurs",
+          "retail": "Revendeurs, spas, hammams",
+          "privateLabel": "Marques capillaires récentes ou en croissance"
+        }
+      ],
+      "note": "Les prix dépendent du format, de la quantité, du conditionnement et de la destination, et font l’objet d’un devis individuel."
+    },
+    "faqTitle": "Questions sur **la commande**",
+    "faq": [
+      {
+        "q": "Pourquoi un seul produit ?",
+        "a": "Nous sommes spécialisés dans le sidr. Plutôt que de présenter plusieurs fois la même poudre, nous proposons un produit unique et bien documenté, dans les formats dont les acheteurs ont besoin."
+      },
+      {
+        "q": "Comment obtenir un prix ?",
+        "a": "Envoyez une demande de devis en précisant le format, la quantité, vos préférences de conditionnement et le pays de destination. Les prix sont établis pour chaque commande."
+      },
+      {
+        "q": "Pouvez-vous fournir des feuilles entières séchées ?",
+        "a": "Posez-nous la question. Nous ne présentons que les formats que nous pouvons fournir de façon régulière, et nous vous confirmerons la disponibilité avec votre devis."
+      }
+    ]
+  },
+  "privateLabel": {
+    "meta": {
+      "title": "Poudre de sidr en marque blanche — Créez votre marque capillaire",
+      "description": "Lancez votre propre marque de poudre de sidr. Marque blanche dès 50 pièces : Ziziphus lotus du Maroc, choix de l’emballage, étiquettes, échantillons, export."
+    },
+    "eyebrow": "Marque blanche",
+    "title": "Poudre de sidr en marque blanche — **Créez votre propre marque de soins capillaires naturels.**",
+    "intro": "Apposez votre nom sur une poudre de feuilles de sidr issue du Ziziphus lotus marocain. Nous fournissons la poudre, vous aidons à choisir le conditionnement et posons votre étiquette : vous lancez votre produit sans avoir à bâtir votre propre chaîne d’approvisionnement.",
+    "ctaStart": "Lancer votre projet",
+    "ctaProcess": "Voir les étapes",
+    "moqBadge": {
+      "label": "Minimum en marque blanche",
+      "value": "50 pcs",
+      "text": "Une quantité de départ réduite pour tester un nouveau produit ou un nouveau marché."
+    },
+    "services": {
+      "eyebrow": "Nos prestations",
+      "title": "De la poudre au **produit à votre marque.**",
+      "text": "Le périmètre de chaque projet est confirmé dans votre devis.",
+      "items": [
+        {
+          "title": "Approvisionnement en poudre de sidr",
+          "text": "Poudre de feuilles de Ziziphus lotus du Maroc, issue d’une seule espèce identifiée."
+        },
+        {
+          "title": "Formats prêts à personnaliser",
+          "text": "La poudre conditionnée dans des formats grand public adaptés à votre étiquette."
+        },
+        {
+          "title": "Choix du conditionnement",
+          "text": "Choisissez parmi les conditionnements disponibles pour la quantité commandée."
+        },
+        {
+          "title": "Étiquetage personnalisé",
+          "text": "Votre étiquette et votre marque apposées sur le conditionnement choisi."
+        },
+        {
+          "title": "Échantillons",
+          "text": "Des échantillons avant production, pour vérifier la poudre et le conditionnement."
+        },
+        {
+          "title": "Documents qualité",
+          "text": "Les documents requis pour votre marché, confirmés avant la commande."
+        },
+        {
+          "title": "Préparation de commande",
+          "text": "Emballage et préparation de vos unités personnalisées pour l’expédition."
+        },
+        {
+          "title": "Expédition internationale",
+          "text": "Livraison dans le monde entier par transporteurs express et fret."
+        }
+      ]
+    },
+    "moq": {
+      "eyebrow": "Quantités minimales de commande",
+      "title": "Des minimums clairs, **format par format.**",
+      "text": "Chaque format a son propre minimum. Nous n’appliquons pas un chiffre unique à tout.",
+      "cols": {
+        "format": "Format",
+        "unit": "Unité",
+        "moq": "Minimum"
+      },
+      "rows": [
+        {
+          "format": "Marque blanche",
+          "unit": "Pièces",
+          "moq": "50 pièces"
+        },
+        {
+          "format": "Prêt à la vente",
+          "unit": "Pièces",
+          "moq": "Sur demande"
+        },
+        {
+          "format": "Vrac",
+          "unit": "Kilos",
+          "moq": "Sur demande"
+        }
+      ],
+      "note": "Certains types de conditionnement ont leurs propres minimums. Nous les confirmons dans votre devis."
+    },
+    "process": {
+      "eyebrow": "Comment ça marche",
+      "title": "Sept étapes vers **votre propre produit au sidr.**",
+      "text": "Chaque projet suit la même démarche claire, adaptée à vos besoins.",
+      "step": "Étape {n}",
+      "steps": [
+        {
+          "title": "Exposez vos besoins",
+          "text": "Indiquez-nous votre marché, la quantité visée, votre budget indicatif et votre calendrier."
+        },
+        {
+          "title": "Choisissez le format",
+          "text": "Nous convenons ensemble du format de poudre et de la quantité par unité."
+        },
+        {
+          "title": "Choisissez le conditionnement",
+          "text": "Sélectionnez un conditionnement parmi les options disponibles pour votre quantité."
+        },
+        {
+          "title": "Validez l’étiquetage",
+          "text": "Envoyez-nous vos fichiers graphiques. Nous vérifions avec vous l’emplacement et les contraintes d’impression."
+        },
+        {
+          "title": "Confirmez spécifications et devis",
+          "text": "Vous recevez les spécifications, la liste des documents et le devis définitif."
+        },
+        {
+          "title": "Validez la commande",
+          "text": "Après validation et accord sur les conditions de paiement, vos unités sont préparées."
+        },
+        {
+          "title": "Organisez l’expédition",
+          "text": "Nous expédions avec le transporteur adapté à votre volume et à votre destination."
+        }
+      ]
+    },
+    "form": {
+      "title": "Lancez votre **projet en marque blanche.**",
+      "text": "Plus votre demande est détaillée, plus notre première réponse sera précise.",
+      "checklist": [
+        "Votre marché et votre pays cibles",
+        "Le nombre approximatif d’unités",
+        "Le type et la taille de conditionnement souhaités",
+        "Si vos fichiers d’étiquette sont prêts"
+      ]
+    },
+    "faqTitle": "Questions sur **la marque blanche**",
+    "faq": [
+      {
+        "q": "Quel est le minimum en marque blanche ?",
+        "a": "Les commandes en marque blanche commencent à 50 pièces. Certains conditionnements peuvent nécessiter une quantité plus élevée ; nous le confirmons dans votre devis."
+      },
+      {
+        "q": "Concevez-vous les étiquettes ?",
+        "a": "Nous apposons votre étiquette sur le conditionnement. Si vous n’avez pas encore de visuel, précisez-le dans votre demande et nous vous présenterons les options."
+      },
+      {
+        "q": "Puis-je d’abord voir des échantillons ?",
+        "a": "Oui. Des échantillons peuvent être prévus avant la production."
+      },
+      {
+        "q": "Qui est responsable des allégations et de la conformité du produit ?",
+        "a": "En tant que propriétaire de la marque, vous êtes responsable des allégations figurant sur votre étiquette et du respect de la réglementation cosmétique du marché où vous vendez. Nous vous fournissons les informations produit et les documents nécessaires à ce travail."
+      }
+    ]
+  },
+  "benefits": {
+    "meta": {
+      "title": "Bienfaits de la poudre de sidr pour les cheveux et le cuir chevelu",
+      "description": "Poudre de sidr : usages traditionnels, ce que disent les études pour les cheveux et la peau, mode d’emploi, sécurité, comparaison avec le henné et le shampooing."
+    },
+    "eyebrow": "Guide des bienfaits",
+    "title": "Bienfaits de la poudre de sidr pour **les cheveux, le cuir chevelu et les soins cosmétiques naturels.**",
+    "intro": "Un guide clair pour comprendre ce qu’est la poudre de sidr, comment elle est traditionnellement utilisée, ce que dit la recherche et où s’arrêtent les preuves.",
+    "reviewed": "Contenu vérifié le {date}",
+    "toc": "Sur cette page",
+    "asideTitle": "Poudre de feuilles de sidr",
+    "asideText": "Poudre de feuilles de Ziziphus lotus du Maroc, en vrac et en marque blanche.",
+    "asideCta": "Voir le produit",
+    "relatedTitle": "Pour aller plus loin"
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact et devis — Poudre de sidr en gros et marque blanche",
+      "description": "Demandez un devis de poudre de feuilles de sidr en vrac, prête à la vente ou en marque blanche. Contact par e-mail, téléphone et WhatsApp pour professionnels."
+    },
+    "title": "Demander un **devis.**",
+    "intro": "Dites-nous ce dont vous avez besoin : format, quantité, conditionnement et destination. Nous vous répondons par e-mail avec les spécifications et les prix.",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "whatsappValue": "Écrivez-nous sur WhatsApp",
+    "waText": "Bonjour, j’ai une question au sujet de la poudre de sidr.",
+    "address": "Localisation",
+    "addressValue": "Maroc",
+    "company": "Les commandes et les devis sont traités via orders@moroccanorganica.com.",
+    "formTitle": "Formulaire de demande de devis"
+  },
+  "legal": {
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Comment Sidr Powder collecte et utilise les données personnelles transmises via ce site."
+    },
+    "terms": {
+      "title": "Conditions générales",
+      "description": "Conditions d’utilisation du site Sidr Powder et conditions générales applicables aux devis."
+    }
+  }
+}
