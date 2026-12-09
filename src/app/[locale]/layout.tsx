@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t('defaultDescription'),
     applicationName: 'Sidr Powder',
     formatDetection: { telephone: false },
-    icons: { icon: '/sidr-favicon-s.svg' },
+    icons: { icon: '/sidr-favicon-s.svg', apple: '/sidr-favicon-s.svg' },
   };
 }
 

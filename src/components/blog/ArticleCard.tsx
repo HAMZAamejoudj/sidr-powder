@@ -10,7 +10,7 @@ export function ArticleCard({ a, className, headingLevel = 3 }: { a: CardArticle
   return (
     <article className={clsx('group flex flex-col', className)}>
       <Link href={{ pathname: '/blog/[slug]', params: { slug: a.slug } }} className="block overflow-hidden rounded-[var(--radius-card)] bg-sage" tabIndex={-1} aria-hidden>
-        <Img slot={a.image} alt="" sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="aspect-square transition-transform duration-700 group-hover:scale-[1.03]" />
+        <Img slot={a.image} alt={a.title} sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="aspect-square transition-transform duration-700 group-hover:scale-[1.03]" />
       </Link>
       <div className="mt-5 flex items-center gap-3 text-[0.8125rem] text-muted">
         <span className="font-semibold text-brand">{a.categoryLabel}</span><span aria-hidden>·</span><span>{a.readingLabel}</span>

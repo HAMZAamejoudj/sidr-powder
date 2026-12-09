@@ -18,7 +18,7 @@ export function Gallery({ slots, alts, label }: { slots: ImageKey[]; alts: strin
           <li key={s}>
             <button type="button" onClick={() => setI(n)} aria-label={alts[n]} aria-pressed={n === i}
               className={clsx('block w-full overflow-hidden rounded-2xl border-2 transition-colors', n === i ? 'border-brand-deep' : 'border-transparent hover:border-line-strong')}>
-              <Image src={images[s].src} alt="" width={240} height={240} sizes="120px" className="aspect-square w-full object-cover" />
+              <Image src={images[s].src} alt={alts[n]} width={240} height={240} sizes="120px" className="aspect-square w-full object-cover" />
             </button>
           </li>
         ))}

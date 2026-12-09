@@ -46,7 +46,7 @@ export default async function BlogPage({ params }: P) {
         <section className="container-x section-tight" aria-label={t('featured')}>
           <article className="group grid items-center gap-10 lg:grid-cols-12">
             <Link href={{ pathname: '/blog/[slug]', params: { slug: featured.slug } }} tabIndex={-1} aria-hidden className="block overflow-hidden rounded-[2rem] lg:col-span-7">
-              <Img slot={featured.image} alt="" priority sizes="(min-width:1024px) 58vw, 100vw" className="aspect-[16/9] transition-transform duration-700 group-hover:scale-[1.02]" />
+              <Img slot={featured.image} alt={featured.title} priority sizes="(min-width:1024px) 58vw, 100vw" className="aspect-[16/9] transition-transform duration-700 group-hover:scale-[1.02]" />
             </Link>
             <div className="lg:col-span-5">
               <p className="eyebrow">{t('featured')} · {t(`categories.${featured.category}`)}</p>

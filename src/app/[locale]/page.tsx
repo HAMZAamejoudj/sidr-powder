@@ -237,6 +237,7 @@ export default async function Home({ params }: P) {
                 loop
                 muted
                 playsInline
+                preload="metadata"
                 className="h-full w-full scale-[1.45] object-cover object-[52%_38%]"
               />
             </div>

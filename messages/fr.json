@@ -1,7 +1,7 @@
 {
   "meta": {
-    "defaultTitle": "Sidr Powder — Poudre de feuilles de sidr (Ziziphus lotus) du Maroc, en gros et en marque blanche",
-    "defaultDescription": "Fournisseur spécialisé de poudre de feuilles de sidr issue du Ziziphus lotus marocain, pour les marques cosmétiques, les distributeurs et les projets en marque blanche."
+    "defaultTitle": "Sidr Powder | Fournisseur de poudre de sidr du Maroc",
+    "defaultDescription": "Poudre de feuilles de sidr (Ziziphus lotus) du Maroc, en gros et en marque blanche pour marques cosmétiques."
   },
   "common": {
     "availableOnRequest": "Disponible sur demande"
@@ -83,7 +83,7 @@
       {
         "eyebrow": "Ziziphus lotus · Maroc",
         "title": "Poudre de sidr authentique. **Ancrée dans la nature.**",
-        "text": "Poudre de feuilles de sidr issue du Ziziphus lotus marocain, pour les soins capillaires naturels, les applications cosmétiques professionnelles et les acheteurs en gros à l’international.",
+        "text": "Poudre de sidr authentique, ancrée dans la nature : fournisseur marocain de poudre de feuilles de Ziziphus lotus pour les soins capillaires, les marques cosmétiques et les acheteurs en gros.",
         "primary": "Découvrir nos produits",
         "secondary": "Demander un devis",
         "alt": "Poudre de feuilles de sidr à côté de feuilles séchées de Ziziphus lotus"
@@ -187,8 +187,8 @@
   },
   "home": {
     "meta": {
-      "title": "Fournisseur de poudre de sidr du Maroc — En gros et marque blanche",
-      "description": "Poudre de feuilles de sidr (Ziziphus lotus) du Maroc : vrac, conditionnement prêt à la vente et marque blanche dès 50 pièces pour marques et distributeurs."
+      "title": "Fournisseur de poudre de sidr du Maroc | En gros",
+      "description": "Poudre de sidr authentique du Maroc : vrac, prêt à la vente et marque blanche dès 50 pièces."
     },
     "trust": {
       "label": "Pourquoi travailler avec nous",
