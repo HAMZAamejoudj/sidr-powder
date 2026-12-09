@@ -45,7 +45,7 @@ export function HeroSlider() {
       {SLIDES.map((s, i) => {
         const c = slides[i];
         const on = i === index;
-        const Heading = i === 0 ? 'h1' : 'h2';
+        const Heading = i === 0 ? 'h1' : 'p';
         return (
           <div key={i} role="group" aria-roledescription="slide" aria-label={`${i + 1} / ${count}`} aria-hidden={!on}
             inert={!on || undefined}
