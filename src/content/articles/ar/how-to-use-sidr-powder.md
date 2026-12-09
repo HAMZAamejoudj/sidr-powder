@@ -6,7 +6,7 @@ title: طريقة استخدام مسحوق السدر في روتين طبيع�
 description: دليل خطوة بخطوة لتحضير مسحوق السدر واستخدامه غسولًا أو قناعًا للشعر، مع نصائح حول القوام والشطف والخلطات وكيفية تكييفه مع شعرك.
 excerpt: كيف تخلط مسحوق السدر، وتضعه، وتشطفه جيدًا، وتعدّل الروتين بما يناسب شعرك، بعيدًا عن التخمين ووصفات النِّسب «السحرية».
 category: usage
-image: blog2
+image: blog6
 published: 2026-12-08
 related: sidr-powder-hair-evidence, sidr-vs-henna, sidr-powder-cosmetic-formulation
 ---

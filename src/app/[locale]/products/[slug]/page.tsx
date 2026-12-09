@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ArrowUpRight, MessageCircle, FileText, AlertTriangle, Package } from 'lucide-react';
+import { ArrowUpRight, FileText, AlertTriangle, Package } from 'lucide-react';
+import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon';
 import { Link } from '@/i18n/navigation';
 import { Gallery } from '@/components/products/Gallery';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -86,7 +87,7 @@ export default async function ProductPage({ params }: P) {
 
             <div className="mt-9 flex flex-wrap gap-3">
               <Link href="/contact" className="btn btn-primary">{t('quoteCta')} <ArrowUpRight size={16} aria-hidden className="rtl:-scale-x-100" /></Link>
-              <a href={whatsappUrl(t('waText'))} className="btn btn-secondary" rel="noopener"><MessageCircle size={16} strokeWidth={1.75} aria-hidden />WhatsApp</a>
+              <a href={whatsappUrl(t('waText'))} className="btn btn-secondary" rel="noopener"><WhatsAppIcon size={16} />WhatsApp</a>
             </div>
             <p className="mt-4 flex gap-2 text-sm text-muted"><FileText size={16} strokeWidth={1.5} className="mt-0.5 shrink-0" aria-hidden />{t('docsNote')}</p>
           </div>

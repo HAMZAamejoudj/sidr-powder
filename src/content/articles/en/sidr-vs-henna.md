@@ -6,7 +6,7 @@ title: "Sidr Powder vs Henna Powder: Key Differences and Cosmetic Applications"
 description: Sidr and henna are both green leaf powders, but one cleanses and the other dyes. Compare plant, compounds, colour effect, uses and formulation considerations.
 excerpt: Both are green leaf powders used in traditional hair care. One cleanses, the other dyes. Here is how they differ and when to use each.
 category: botany
-image: blog1
+image: blog5
 published: 2026-12-08
 related: what-is-sidr-powder, how-to-use-sidr-powder, sidr-powder-cosmetic-formulation
 ---

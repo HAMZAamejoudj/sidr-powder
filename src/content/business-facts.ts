@@ -19,7 +19,7 @@ export const facts = {
   operator: {
     value: 'Moroccan Organica',
     status: 'unverified',
-    note: 'Inferred: the previous site linked to moroccanorganica.com and used orders@moroccanorganica.com. Confirm legal entity name.',
+    note: 'Inferred: the previous site linked to moroccanorganica.com and used order@sidrpowder.com. Confirm legal entity name.',
   } as Fact,
   botanicalName: {
     value: 'Ziziphus lotus (L.) Lam.',
@@ -49,11 +49,10 @@ export const facts = {
   } as Fact<string[]>,
   phone: { value: '+212 648 273 228', status: 'existing-site' } as Fact,
   whatsapp: { value: '212648273228', status: 'existing-site' } as Fact,
-  email: { value: 'orders@moroccanorganica.com', status: 'existing-site' } as Fact,
+  email: { value: 'order@sidrpowder.com', status: 'existing-site' } as Fact,
   address: {
-    value: 'Industrial Zone, Morocco',
-    status: 'unverified',
-    note: 'Previous site: "Manufacturing Facility, Industrial Zone, Morocco". Needs full street address and city.',
+    value: 'JW8W+XC8, Rue El Bayrouni, Azli El Janoubi, Marrakech 40150, Morocco',
+    status: 'existing-site',
   } as Fact,
   paymentMethods: {
     value: ['Bank transfer', 'Western Union', 'MoneyGram', 'Wise', 'Credit card'],

@@ -8,6 +8,7 @@ import { routing, isRtl, type Locale } from '@/i18n/routing';
 import { manrope, ARABIC_PRELOAD } from '../fonts';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
+import { FloatingWhatsApp } from '@/components/ui/FloatingWhatsApp';
 import { JsonLd, organizationLd, websiteLd } from '@/lib/seo/jsonld';
 import { SITE_URL } from '@/content/site';
 
@@ -26,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t('defaultDescription'),
     applicationName: 'Sidr Powder',
     formatDetection: { telephone: false },
-    icons: { icon: '/icon.svg' },
+    icons: { icon: '/sidr-favicon-s.svg' },
   };
 }
 
@@ -48,6 +49,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <Header />
           <main id="main">{children}</main>
           <Footer />
+          <FloatingWhatsApp />
         </NextIntlClientProvider>
         <JsonLd data={[organizationLd(t('defaultDescription')), websiteLd(locale)]} />
       </body>

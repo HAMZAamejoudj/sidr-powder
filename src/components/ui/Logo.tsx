@@ -5,7 +5,7 @@ import clsx from 'clsx';
 /** Uses the original logo once LOGO is set in content/images.ts; until then a typographic wordmark. */
 export function Logo({ className, light }: { className?: string; light?: boolean }) {
   if (LOGO) {
-    return <Image src={LOGO.src} alt="Sidr Powder" width={LOGO.width} height={LOGO.height} className={clsx('h-9 w-auto', className)} priority />;
+    return <Image src={LOGO.src} alt="Sidr Powder" width={LOGO.width} height={LOGO.height} className={clsx('h-12 w-auto md:h-14', className)} priority />;
   }
   return (
     <span className={clsx('inline-flex items-center gap-2.5', light ? 'text-white' : 'text-brand-ink', className)} dir="ltr">

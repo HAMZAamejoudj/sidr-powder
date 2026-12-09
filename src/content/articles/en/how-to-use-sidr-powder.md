@@ -6,7 +6,7 @@ title: How to Use Sidr Powder in a Natural Hair Cleansing Routine
 description: Step-by-step guide to preparing and using Sidr powder as a hair wash or mask, with tips on consistency, rinsing, blends and how to adapt it to your hair.
 excerpt: How to mix Sidr powder, apply it, rinse it out properly, and adjust the routine to your hair — without guesswork about miracle ratios.
 category: usage
-image: blog2
+image: blog6
 published: 2026-12-08
 related: sidr-powder-hair-evidence, sidr-vs-henna, sidr-powder-cosmetic-formulation
 ---

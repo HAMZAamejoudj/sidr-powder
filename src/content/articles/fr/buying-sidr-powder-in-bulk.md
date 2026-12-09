@@ -6,7 +6,7 @@ title: "Acheter de la poudre de sidr en gros : le guide complet"
 description: "Acheter de la poudre de sidr en gros : format, quantités, emballage, échantillons, devis, paiement, transport et douane pour vos commandes internationales."
 excerpt: "Du premier échantillon à la livraison : formats, quantités, conditionnement, devis, transport et douane pour la poudre de sidr en gros."
 category: sourcing
-image: blog3
+image: blog7
 published: 2026-12-08
 related: evaluate-sidr-powder-quality, private-label-sidr-powder-guide, sidr-powder-cosmetic-formulation
 ---

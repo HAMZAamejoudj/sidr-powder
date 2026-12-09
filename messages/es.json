@@ -27,7 +27,7 @@
     "partOf": "Sitio web hermano:",
     "navTitle": "Explorar",
     "contactTitle": "Contacto",
-    "address": "Marruecos",
+    "address": "JW8W+XC8, Rue El Bayrouni, Azli El Janoubi, Marrakech 40150, Marruecos",
     "paymentTitle": "Formas de pago",
     "shippingTitle": "Empresas de transporte",
     "payment": {
@@ -146,8 +146,8 @@
     "successTitle": "Gracias: su solicitud se ha enviado.",
     "successText": "Nuestro equipo ha recibido su mensaje y le responderá por correo electrónico. Si su solicitud es urgente, también puede contactarnos por WhatsApp.",
     "another": "Enviar otra solicitud",
-    "errorText": "No se ha podido enviar su solicitud. Inténtelo de nuevo o escriba directamente a orders@moroccanorganica.com.",
-    "unconfigured": "El envío del formulario en línea aún no está configurado. Escriba a orders@moroccanorganica.com o utilice WhatsApp: su solicitud nos llegará por esa vía."
+    "errorText": "No se ha podido enviar su solicitud. Inténtelo de nuevo o escriba directamente a order@sidrpowder.com.",
+    "unconfigured": "El envío del formulario en línea aún no está configurado. Escriba a order@sidrpowder.com o utilice WhatsApp: su solicitud nos llegará por esa vía."
   },
   "blogList": {
     "meta": {
@@ -838,8 +838,8 @@
     "whatsappValue": "Escríbanos por WhatsApp",
     "waText": "Hola, tengo una pregunta sobre el polvo de sidr.",
     "address": "Ubicación",
-    "addressValue": "Marruecos",
-    "company": "Los pedidos y presupuestos se gestionan a través de orders@moroccanorganica.com.",
+    "addressValue": "JW8W+XC8, Rue El Bayrouni, Azli El Janoubi, Marrakech 40150, Marruecos",
+    "company": "Los pedidos y presupuestos se gestionan a través de order@sidrpowder.com.",
     "formTitle": "Formulario de solicitud de presupuesto"
   },
   "legal": {

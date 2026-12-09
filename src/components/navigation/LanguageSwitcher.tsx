@@ -19,6 +19,53 @@ function readAlternates() {
 
 const names: Record<Locale, string> = { en: 'English', fr: 'Français', ar: 'العربية', es: 'Español' };
 
+function FlagIcon({ locale }: { locale: Locale }) {
+  if (locale === 'en') {
+    return (
+      <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0 rounded-full border border-black/10" aria-hidden="true">
+        <clipPath id="flag-en"><circle cx="12" cy="12" r="12" /></clipPath>
+        <g clipPath="url(#flag-en)">
+          <rect width="24" height="24" fill="#012169" />
+          <path d="M0 0l24 24M24 0L0 24" stroke="#FFF" strokeWidth="4" />
+          <path d="M0 0l24 24M24 0L0 24" stroke="#C8102E" strokeWidth="2" />
+          <path d="M12 0v24M0 12h24" stroke="#FFF" strokeWidth="6" />
+          <path d="M12 0v24M0 12h24" stroke="#C8102E" strokeWidth="3.5" />
+        </g>
+      </svg>
+    );
+  }
+  if (locale === 'fr') {
+    return (
+      <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0 rounded-full border border-black/10" aria-hidden="true">
+        <clipPath id="flag-fr"><circle cx="12" cy="12" r="12" /></clipPath>
+        <g clipPath="url(#flag-fr)">
+          <rect width="8" height="24" x="0" fill="#002395" />
+          <rect width="8" height="24" x="8" fill="#FFFFFF" />
+          <rect width="8" height="24" x="16" fill="#ED2939" />
+        </g>
+      </svg>
+    );
+  }
+  if (locale === 'ar') {
+    return (
+      <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0 rounded-full border border-black/10" aria-hidden="true">
+        <circle cx="12" cy="12" r="12" fill="#C1272D" />
+        <path d="M12 7.2l1.1 3.4h3.6l-2.9 2.1 1.1 3.4-2.9-2.1-2.9 2.1 1.1-3.4-2.9-2.1h3.6Z" fill="none" stroke="#006233" strokeWidth="1.2" strokeLinejoin="round" />
+      </svg>
+    );
+  }
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0 rounded-full border border-black/10" aria-hidden="true">
+      <clipPath id="flag-es"><circle cx="12" cy="12" r="12" /></clipPath>
+      <g clipPath="url(#flag-es)">
+        <rect width="24" height="6" y="0" fill="#AA151B" />
+        <rect width="24" height="12" y="6" fill="#F1BF00" />
+        <rect width="24" height="6" y="18" fill="#AA151B" />
+      </g>
+    </svg>
+  );
+}
+
 /** Links to the equivalent page in each language. Uses the page's hreflang links when present (articles have localized slugs). */
 export function LanguageSwitcher({ variant = 'dropdown' }: { variant?: 'dropdown' | 'list' }) {
   const locale = useLocale() as Locale;
@@ -54,8 +101,11 @@ export function LanguageSwitcher({ variant = 'dropdown' }: { variant?: 'dropdown
       <a href={hrefFor(l)} hrefLang={l} lang={l} aria-current={l === locale ? 'true' : undefined}
         className={clsx('flex items-center justify-between gap-6 rounded-xl px-3.5 py-2.5 text-[0.9375rem] transition-colors',
           l === locale ? 'font-semibold text-brand-deep' : 'text-ink hover:bg-sage')}>
-        <span>{names[l]}</span>
-        {l === locale ? <Check size={16} strokeWidth={1.75} aria-hidden /> : <span className="text-xs uppercase text-muted">{l}</span>}
+        <span className="inline-flex items-center gap-2.5">
+          <FlagIcon locale={l} />
+          <span>{names[l]}</span>
+        </span>
+        {l === locale ? <Check size={16} strokeWidth={1.75} aria-hidden /> : null}
       </a>
     </li>
   ));

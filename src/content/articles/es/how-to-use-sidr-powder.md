@@ -6,7 +6,7 @@ title: Cómo utilizar el polvo de sidr para lavar el cabello
 description: "Guía paso a paso para preparar y usar el polvo de sidr como lavado o mascarilla capilar: consistencia, aclarado, mezclas y cómo adaptarlo a su cabello."
 excerpt: Cómo mezclar el polvo de sidr, aplicarlo, aclararlo bien y ajustar la rutina a su cabello, sin proporciones milagrosas ni conjeturas.
 category: usage
-image: blog2
+image: blog6
 published: 2026-12-08
 related: sidr-powder-hair-evidence, sidr-vs-henna, sidr-powder-cosmetic-formulation
 ---

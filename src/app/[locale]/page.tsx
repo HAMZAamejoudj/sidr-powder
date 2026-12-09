@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { ArrowUpRight, Leaf, Boxes, Tag, Truck, FileText, Sprout } from 'lucide-react';
+import { ArrowUpRight, Boxes, Tag, Truck, FileText } from 'lucide-react';
+import { LotusHandIcon } from '@/components/ui/LotusHandIcon';
+import { LotusHandsIcon } from '@/components/ui/LotusHandsIcon';
 import { Link } from '@/i18n/navigation';
 import { HeroSlider } from '@/components/sections/HeroSlider';
 import { CtaBand } from '@/components/sections/CtaBand';
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   return buildMetadata({ locale, href: '/', title: t('title'), description: t('description') });
 }
 
-const trustIcons = [Sprout, Leaf, Boxes, Tag, Truck, FileText];
+const trustIcons = [LotusHandIcon, LotusHandsIcon, Boxes, Tag, Truck, FileText];
 
 export default async function Home({ params }: P) {
   const { locale } = await params;
@@ -51,7 +53,7 @@ export default async function Home({ params }: P) {
             const Icon = trustIcons[i];
             return (
               <div key={i}>
-                <Icon size={22} strokeWidth={1.5} className="text-brand" aria-hidden />
+                <Icon size={36} strokeWidth={1.5} className="text-brand" aria-hidden />
                 <p className="mt-3 text-[0.9375rem] font-semibold text-ink">{it.title}</p>
                 <p className="mt-1 text-sm leading-relaxed text-muted">{it.text}</p>
               </div>
@@ -214,6 +216,31 @@ export default async function Home({ params }: P) {
             <h2 id="faq-h" className="headline mt-4 text-h2"><RichHeadline text={t('faq.title')} /></h2>
           </div>
           <div className="lg:col-span-8"><Faq items={faq} /></div>
+        </div>
+      </section>
+
+      {/* Video showcase */}
+      <section className="container-x section" aria-labelledby="video-h">
+        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <p className="eyebrow">SIDR POWDER</p>
+            <h2 id="video-h" className="headline mt-4 text-h2 text-ink">Pure Moroccan Sidr Leaf Powder</h2>
+            <p className="mt-5 text-lead text-muted">
+              Finely milled from wild Ziziphus lotus leaves, preserving natural saponins and rich botanical colour for hair care, cosmetic formulations and private-label brands.
+            </p>
+          </div>
+          <div className="lg:col-span-7 flex justify-center lg:justify-end">
+            <div className="relative aspect-square w-full max-w-[460px] overflow-hidden rounded-[2rem] bg-sage shadow-lg">
+              <video
+                src="/vedio/sider%20powder.mp4"
+                autoPlay
+                loop
+                muted
+                playsInline
+                className="h-full w-full scale-[1.45] object-cover object-[52%_38%]"
+              />
+            </div>
+          </div>
         </div>
       </section>
 

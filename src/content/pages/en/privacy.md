@@ -6,7 +6,7 @@ title: Privacy Policy
 
 ## Who we are
 
-This website, sidrpowder.com ("Sidr Powder", "we"), presents Sidr leaf powder for professional buyers. You can contact us about privacy at orders@moroccanorganica.com.
+This website, sidrpowder.com ("Sidr Powder", "we"), presents Sidr leaf powder for professional buyers. You can contact us about privacy at order@sidrpowder.com.
 
 ## What data we collect
 
@@ -35,7 +35,7 @@ We keep enquiries for as long as needed to handle your request and any resulting
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct or delete your personal data, or to object to its use. To make a request, email orders@moroccanorganica.com. You may also complain to your local data protection authority. In Morocco this is the CNDP.
+Depending on where you live, you may have the right to access, correct or delete your personal data, or to object to its use. To make a request, email order@sidrpowder.com. You may also complain to your local data protection authority. In Morocco this is the CNDP.
 
 ## Changes
 

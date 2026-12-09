@@ -6,7 +6,7 @@ title: "الدليل الشامل لشراء مسحوق السدر بالجمل�
 description: كيف تشتري مسحوق السدر بالجملة: اختيار الشكل، وتخطيط الكمية، والتعبئة، والعيّنات، وعروض الأسعار، والدفع، والشحن، والجمارك للطلبات الدولية.
 excerpt: من أول عيّنة حتى التسليم: الأشكال، والكميات، والتعبئة، وعروض الأسعار، والشحن، والجمارك لمسحوق السدر بالجملة.
 category: sourcing
-image: blog3
+image: blog7
 published: 2026-12-08
 related: evaluate-sidr-powder-quality, private-label-sidr-powder-guide, sidr-powder-cosmetic-formulation
 ---

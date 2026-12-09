@@ -30,4 +30,4 @@ No somos responsables de las pérdidas indirectas derivadas del uso de este siti
 
 ## Contacto
 
-Preguntas sobre estos términos: orders@moroccanorganica.com.
+Preguntas sobre estos términos: order@sidrpowder.com.

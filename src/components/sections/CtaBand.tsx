@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
-import { ArrowUpRight, MessageCircle, Mail } from 'lucide-react';
+import { ArrowUpRight, Mail } from 'lucide-react';
+import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon';
 import { Link } from '@/i18n/navigation';
 import { Img } from '@/components/ui/Img';
 import { RichHeadline } from '@/components/ui/RichHeadline';
@@ -18,7 +19,7 @@ export async function CtaBand({ title }: { title?: string }) {
           <p className="mt-5 text-lead text-white/80">{t('text')}</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <Link href="/contact" className="btn bg-white text-brand-deep hover:bg-sage">{t('quote')} <ArrowUpRight size={16} strokeWidth={1.75} aria-hidden className="rtl:-scale-x-100" /></Link>
-            <a href={whatsappUrl(t('waText'))} className="btn glass-dark btn-ghost-light" rel="noopener"><MessageCircle size={16} strokeWidth={1.75} aria-hidden />WhatsApp</a>
+            <a href={whatsappUrl(t('waText'))} className="btn glass-dark btn-ghost-light" rel="noopener"><WhatsAppIcon size={16} />WhatsApp</a>
             <a href={`mailto:${facts.email.value}`} className="btn btn-ghost-light underline-offset-4 hover:underline"><Mail size={16} strokeWidth={1.75} aria-hidden />{t('email')}</a>
           </div>
         </div>

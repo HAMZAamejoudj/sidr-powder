@@ -6,7 +6,7 @@ title: Política de privacidad
 
 ## Quiénes somos
 
-Este sitio web, sidrpowder.com («Sidr Powder», «nosotros»), presenta el polvo de hoja de sidr a compradores profesionales. Puede contactarnos sobre cuestiones de privacidad en orders@moroccanorganica.com.
+Este sitio web, sidrpowder.com («Sidr Powder», «nosotros»), presenta el polvo de hoja de sidr a compradores profesionales. Puede contactarnos sobre cuestiones de privacidad en order@sidrpowder.com.
 
 ## Qué datos recopilamos
 
@@ -35,7 +35,7 @@ Conservamos las consultas durante el tiempo necesario para gestionar su solicitu
 
 ## Sus derechos
 
-Según el lugar donde resida, puede tener derecho a acceder a sus datos personales, rectificarlos o suprimirlos, o a oponerse a su uso. Para presentar una solicitud, escriba a orders@moroccanorganica.com. También puede presentar una reclamación ante la autoridad de protección de datos de su país. En Marruecos, esta autoridad es la CNDP.
+Según el lugar donde resida, puede tener derecho a acceder a sus datos personales, rectificarlos o suprimirlos, o a oponerse a su uso. Para presentar una solicitud, escriba a order@sidrpowder.com. También puede presentar una reclamación ante la autoridad de protección de datos de su país. En Marruecos, esta autoridad es la CNDP.
 
 ## Cambios
 

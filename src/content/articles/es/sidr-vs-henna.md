@@ -6,7 +6,7 @@ title: Polvo de sidr frente a henna: diferencias y usos cosméticos
 description: El sidr y la henna son polvos de hoja verdes, pero uno limpia y el otro tiñe. Compare planta, compuestos, efecto en el color, usos y formulación.
 excerpt: Ambos son polvos de hoja verdes del cuidado capilar tradicional. Uno limpia y el otro tiñe. Así se diferencian y así se elige cada uno.
 category: botany
-image: blog1
+image: blog5
 published: 2026-12-08
 related: what-is-sidr-powder, how-to-use-sidr-powder, sidr-powder-cosmetic-formulation
 ---

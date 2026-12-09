@@ -30,4 +30,4 @@ title: الشروط والأحكام
 
 ## التواصل
 
-للأسئلة المتعلقة بهذه الشروط: orders@moroccanorganica.com.
+للأسئلة المتعلقة بهذه الشروط: order@sidrpowder.com.

@@ -6,7 +6,7 @@ title: "مسحوق السدر مقابل الحناء: الفروق الأساس
 description: السدر والحناء مسحوقا أوراق أخضران، لكن أحدهما ينظّف والآخر يصبغ. قارن بينهما من حيث النبات والمركّبات واللون والاستخدامات والتركيب.
 excerpt: كلاهما مسحوق أوراق أخضر يُستخدم في العناية التقليدية بالشعر، لكن أحدهما ينظّف والآخر يصبغ. إليك الفروق بينهما ومتى تستخدم كلًّا منهما.
 category: botany
-image: blog1
+image: blog5
 published: 2026-12-08
 related: what-is-sidr-powder, how-to-use-sidr-powder, sidr-powder-cosmetic-formulation
 ---

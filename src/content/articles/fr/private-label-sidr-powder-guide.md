@@ -6,7 +6,7 @@ title: "Poudre de sidr en marque blanche : guide pour marques capillaires"
 description: "Lancer une poudre de sidr en marque blanche : positionnement, emballage, étiquetage, quantités minimales, responsabilités réglementaires et plan de lancement."
 excerpt: "Comment lancer votre propre poudre de sidr : positionnement, emballage, étiquettes, minimums, conformité et plan de lancement réaliste."
 category: sourcing
-image: blog4
+image: blog8
 published: 2026-12-08
 related: buying-sidr-powder-in-bulk, sidr-powder-cosmetic-formulation, sidr-powder-hair-evidence
 ---

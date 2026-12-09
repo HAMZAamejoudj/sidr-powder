@@ -6,7 +6,7 @@ title: A Complete Guide to Buying Sidr Powder in Bulk
 description: How to buy Sidr powder wholesale — choosing the format, planning quantity, packaging, samples, quotations, payment, shipping and customs for international orders.
 excerpt: From your first sample to delivery: formats, quantities, packaging, quotations, shipping and customs for wholesale Sidr powder.
 category: sourcing
-image: blog3
+image: blog7
 published: 2026-12-08
 related: evaluate-sidr-powder-quality, private-label-sidr-powder-guide, sidr-powder-cosmetic-formulation
 ---

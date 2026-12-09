@@ -6,7 +6,7 @@ title: "Private Label Sidr Powder: A Guide for Natural Hair Care Brands"
 description: How to launch a private-label Sidr powder product. Positioning, packaging, labelling, minimum quantities, compliance responsibilities and a step-by-step launch plan.
 excerpt: How to launch your own Sidr powder: positioning, packaging, labels, minimums, compliance and a realistic launch plan.
 category: sourcing
-image: blog4
+image: blog8
 published: 2026-12-08
 related: buying-sidr-powder-in-bulk, sidr-powder-cosmetic-formulation, sidr-powder-hair-evidence
 ---

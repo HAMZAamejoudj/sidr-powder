@@ -6,7 +6,7 @@ title: "Polvo de sidr de marca blanca: guía para marcas capilares"
 description: "Cómo lanzar un polvo de sidr de marca blanca: posicionamiento, envase, etiquetado, mínimos, cumplimiento normativo y plan de lanzamiento."
 excerpt: "Cómo lanzar su propio polvo de sidr: posicionamiento, envase, etiquetas, mínimos, cumplimiento normativo y un plan de lanzamiento realista."
 category: sourcing
-image: blog4
+image: blog8
 published: 2026-12-08
 related: buying-sidr-powder-in-bulk, sidr-powder-cosmetic-formulation, sidr-powder-hair-evidence
 ---

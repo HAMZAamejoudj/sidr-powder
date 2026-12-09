@@ -6,7 +6,7 @@ title: "Poudre de sidr ou henné : différences et usages cosmétiques"
 description: "Le sidr lave, le henné colore. Deux poudres de feuilles vertes comparées : plante, composés, effet sur la couleur, usages et points de formulation."
 excerpt: Deux poudres de feuilles vertes utilisées dans les soins capillaires traditionnels. L’une lave, l’autre colore. Voici ce qui les distingue et quand utiliser chacune.
 category: botany
-image: blog1
+image: blog5
 published: 2026-12-08
 related: what-is-sidr-powder, how-to-use-sidr-powder, sidr-powder-cosmetic-formulation
 ---

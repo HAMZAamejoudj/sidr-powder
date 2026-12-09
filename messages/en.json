@@ -27,7 +27,7 @@
     "partOf": "Sister website:",
     "navTitle": "Explore",
     "contactTitle": "Contact",
-    "address": "Morocco",
+    "address": "JW8W+XC8, Rue El Bayrouni, Azli El Janoubi, Marrakech 40150, Morocco",
     "paymentTitle": "Payment methods",
     "shippingTitle": "Shipping partners",
     "payment": {
@@ -146,8 +146,8 @@
     "successTitle": "Thank you — your request was sent.",
     "successText": "Our team has received your message and will reply by email. If your request is urgent, you can also contact us on WhatsApp.",
     "another": "Send another request",
-    "errorText": "Your request could not be sent. Please try again, or email orders@moroccanorganica.com directly.",
-    "unconfigured": "Online form delivery is not configured yet. Please email orders@moroccanorganica.com or use WhatsApp — your request will reach us there."
+    "errorText": "Your request could not be sent. Please try again, or email order@sidrpowder.com directly.",
+    "unconfigured": "Online form delivery is not configured yet. Please email order@sidrpowder.com or use WhatsApp — your request will reach us there."
   },
   "blogList": {
     "meta": {
@@ -838,8 +838,8 @@
     "whatsappValue": "Message us on WhatsApp",
     "waText": "Hello, I have a question about Sidr powder.",
     "address": "Location",
-    "addressValue": "Morocco",
-    "company": "Orders and quotations are handled through orders@moroccanorganica.com.",
+    "addressValue": "JW8W+XC8, Rue El Bayrouni, Azli El Janoubi, Marrakech 40150, Morocco",
+    "company": "Orders and quotations are handled through order@sidrpowder.com.",
     "formTitle": "Quote request form"
   },
   "legal": {

@@ -6,7 +6,7 @@ title: "مسحوق السدر بعلامة خاصة: دليل لعلامات ا�
 description: كيف تطلق منتج مسحوق سدر بعلامتك الخاصة: التموضع، والتعبئة، والملصقات، والحد الأدنى للكميات، ومسؤوليات الامتثال، وخطة إطلاق خطوة بخطوة.
 excerpt: كيف تطلق مسحوق السدر الخاص بك: التموضع، والتعبئة، والملصقات، والحد الأدنى، والامتثال، وخطة إطلاق واقعية.
 category: sourcing
-image: blog4
+image: blog8
 published: 2026-12-08
 related: buying-sidr-powder-in-bulk, sidr-powder-cosmetic-formulation, sidr-powder-hair-evidence
 ---

@@ -30,4 +30,4 @@ Nous ne sommes pas responsables des préjudices indirects résultant de l’util
 
 ## Contact
 
-Pour toute question sur ces conditions : orders@moroccanorganica.com.
+Pour toute question sur ces conditions : order@sidrpowder.com.

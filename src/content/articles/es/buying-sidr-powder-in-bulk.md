@@ -6,7 +6,7 @@ title: Guía completa para comprar polvo de sidr al por mayor
 description: "Cómo comprar polvo de sidr al por mayor: formato, cantidad, envase, muestras, presupuestos, pago, transporte y aduanas en pedidos internacionales."
 excerpt: "De la primera muestra a la entrega: formatos, cantidades, envases, presupuestos, transporte y aduanas del polvo de sidr al por mayor."
 category: sourcing
-image: blog3
+image: blog7
 published: 2026-12-08
 related: evaluate-sidr-powder-quality, private-label-sidr-powder-guide, sidr-powder-cosmetic-formulation
 ---

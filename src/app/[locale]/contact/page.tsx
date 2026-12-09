@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { Mail, Phone, MessageCircle, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
+import { WhatsAppIcon } from '@/components/ui/WhatsAppIcon';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { RichHeadline } from '@/components/ui/RichHeadline';
 import { QuoteForm } from '@/components/forms/QuoteForm';
@@ -26,7 +27,7 @@ export default async function ContactPage({ params }: P) {
   const items = [
     { icon: Mail, label: t('email'), value: facts.email.value, href: `mailto:${facts.email.value}`, ltr: true },
     { icon: Phone, label: t('phone'), value: facts.phone.value, href: `tel:${facts.phone.value.replace(/\s/g, '')}`, ltr: true },
-    { icon: MessageCircle, label: 'WhatsApp', value: t('whatsappValue'), href: whatsappUrl(t('waText')) },
+    { icon: WhatsAppIcon, label: 'WhatsApp', value: t('whatsappValue'), href: whatsappUrl(t('waText')) },
     { icon: MapPin, label: t('address'), value: t('addressValue') },
   ];
   return (

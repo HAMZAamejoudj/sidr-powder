@@ -6,7 +6,7 @@ title: Comment utiliser la poudre de sidr pour laver ses cheveux
 description: "Guide pas à pas pour préparer et utiliser la poudre de sidr en lavant ou en masque capillaire : consistance, rinçage, mélanges et adaptation à vos cheveux."
 excerpt: Comment mélanger la poudre de sidr, l’appliquer, bien la rincer et adapter la routine à vos cheveux, sans chercher de dosage miracle.
 category: usage
-image: blog2
+image: blog6
 published: 2026-12-08
 related: sidr-powder-hair-evidence, sidr-vs-henna, sidr-powder-cosmetic-formulation
 ---
