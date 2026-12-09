@@ -21,7 +21,7 @@ export async function Footer() {
           <p className="mt-5 max-w-sm text-[0.9375rem] leading-relaxed text-muted">{t('about')}</p>
         </div>
         <nav className="md:col-span-2" aria-label={t('navTitle')}>
-          <h2 className="text-sm font-semibold text-ink">{t('navTitle')}</h2>
+          <p className="text-sm font-semibold text-ink">{t('navTitle')}</p>
           <ul className="mt-4 space-y-2.5 text-[0.9375rem] text-muted">
             {(['/', '/products', '/private-label', '/benefits', '/blog', '/contact'] as const).map((h, i) => (
               <li key={h}><Link href={h} className="hover:text-ink">{nav((['home', 'products', 'privateLabel', 'benefits', 'blog', 'contact'] as const)[i])}</Link></li>
@@ -29,7 +29,7 @@ export async function Footer() {
           </ul>
         </nav>
         <div className="md:col-span-3">
-          <h2 className="text-sm font-semibold text-ink">{t('contactTitle')}</h2>
+          <p className="text-sm font-semibold text-ink">{t('contactTitle')}</p>
           <ul className="mt-4 space-y-3 text-[0.9375rem] text-muted">
             <li><a href={`mailto:${facts.email.value}`} className="inline-flex items-center gap-2.5 hover:text-ink"><Mail size={16} strokeWidth={1.5} aria-hidden />{facts.email.value}</a></li>
             <li><a href={`tel:${facts.phone.value.replace(/\s/g, '')}`} className="inline-flex items-center gap-2.5 hover:text-ink" dir="ltr"><Phone size={16} strokeWidth={1.5} aria-hidden />{facts.phone.value}</a></li>
@@ -38,7 +38,7 @@ export async function Footer() {
           </ul>
         </div>
         <div className="md:col-span-3">
-          <h2 className="text-sm font-semibold text-ink">{t('paymentTitle')}</h2>
+          <p className="text-sm font-semibold text-ink">{t('paymentTitle')}</p>
           <div className="mt-4 flex flex-wrap items-center gap-2.5" dir="ltr">
             {/* Bank transfer */}
             <span aria-label="Bank transfer" className="group relative inline-flex h-10 items-center justify-center rounded-lg border border-line bg-white px-3.5 shadow-2xs">
@@ -79,7 +79,7 @@ export async function Footer() {
             </span>
           </div>
 
-          <h2 className="mt-7 text-sm font-semibold text-ink">{t('shippingTitle')}</h2>
+          <p className="mt-7 text-sm font-semibold text-ink">{t('shippingTitle')}</p>
           <div className="mt-4 flex flex-wrap items-center gap-2.5" dir="ltr">
             {/* DHL */}
             <span aria-label="DHL" className="group relative inline-flex h-10 items-center justify-center rounded-lg border border-line bg-[#FFCC00] px-3.5 shadow-2xs">
